@@ -440,8 +440,8 @@
     "in_earnings_season": false
   },
   "LAKE": {
-    "last_updated": "2026-07-22T14:58:37.509794",
-    "in_earnings_season": true
+    "last_updated": "2026-12-04T20:43:08.365705",
+    "in_earnings_season": false
   },
   "LBRT": {
     "last_updated": "2026-12-01T01:19:56.462471",
@@ -1688,8 +1688,8 @@
     "in_earnings_season": false
   },
   "PLD": {
-    "last_updated": "2026-08-14T13:38:06.721180",
-    "in_earnings_season": true
+    "last_updated": "2026-12-04T20:55:02.615582",
+    "in_earnings_season": false
   },
   "PLUS": {
     "last_updated": "2026-11-16T10:47:30.444829",
@@ -2536,8 +2536,8 @@
     "in_earnings_season": false
   },
   "STRF": {
-    "last_updated": "2026-07-22T15:21:07.366768",
-    "in_earnings_season": true
+    "last_updated": "2026-12-04T21:04:04.704969",
+    "in_earnings_season": false
   },
   "STRL": {
     "last_updated": "2026-08-14T13:47:21.848166",
@@ -3464,8 +3464,8 @@
     "in_earnings_season": false
   },
   "XYL": {
-    "last_updated": "2026-08-14T13:55:54.252408",
-    "in_earnings_season": true
+    "last_updated": "2026-12-04T21:12:41.610511",
+    "in_earnings_season": false
   },
   "XYZ": {
     "last_updated": "2026-11-16T11:05:09.497414",
@@ -4644,8 +4644,8 @@
     "in_earnings_season": false
   },
   "ALG": {
-    "last_updated": "2026-08-14T12:55:56.031335",
-    "in_earnings_season": true
+    "last_updated": "2026-12-04T20:13:31.537847",
+    "in_earnings_season": false
   },
   "ALGM": {
     "last_updated": "2026-08-14T12:55:56.892964",
@@ -8092,7 +8092,7 @@
     "in_earnings_season": false
   },
   "BWXT": {
-    "last_updated": "2026-08-18T12:44:11.916144",
+    "last_updated": "2026-12-04T20:20:51.418145",
     "in_earnings_season": false
   },
   "CAMP": {

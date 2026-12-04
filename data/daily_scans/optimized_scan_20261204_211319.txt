@@ -1,0 +1,2289 @@
+================================================================================
+OPTIMIZED FULL MARKET SCAN - ALL US STOCKS
+Scan Date: 2026-12-04
+Generated: 2026-12-04 21:13:19
+================================================================================
+
+SCANNING STATISTICS
+--------------------------------------------------------------------------------
+Total Universe: 3,733 stocks
+Analyzed: 1,831 stocks
+Processing Time: 62.2 minutes
+Actual TPS: 1.00
+🟡 Error Rate: 3.78%
+🟢 Buy Signals: 409
+🔴 Sell Signals: 524
+
+
+============================================================
+BENCHMARK SUMMARY
+============================================================
+
+🟡 SPY Trend Classification:
+  Phase: 1 - Base Building
+  Trend: Consolidating
+  Current Price: $727.21
+  🔴 50 SMA: $753.88 (slope: -0.0849)
+  🟢 200 SMA: $732.42 (slope: 0.0317)
+  🟢 Confidence: 85%
+
+Market Breadth (n=1831):
+  🟡 Phase 1 (Base Building): 783 stocks (42.8%)
+  🟢 Phase 2 (Uptrend): 475 stocks (25.9%)
+  🟡 Phase 3 (Distribution): 16 stocks (0.9%)
+  🔴 Phase 4 (Downtrend): 557 stocks (30.4%)
+  🔴 Breadth Quality: Fair
+
+🟡 Market Regime: TRANSITIONAL / Uncertain
+
+Interpretation:
+  🟡 Mixed/transitional market - be selective
+  → Focus on highest quality setups only
+============================================================
+
+
+================================================================================
+🟢 TOP BUY SIGNALS (Score >= 70) - 409 Total
+================================================================================
+
+
+################################################################################
+⭐ BUY #1: RXO | Score: 122.1/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $28.10
+🟢 Risk/Reward: 6.1:1 (Risk $1.46, Reward $8.87)
+Breakout: $29.17
+🟡 RS: 0.494
+🟢 VCP: 2 contractions: 7.2% → 6.5% (quality: 66/100)
+
+Key Reasons:
+  • Good Stage 2: 6.8% above 50 SMA
+  • SMAs rising strongly (50:0.684, 200:0.300)
+  • 🟡 VCP Breakout (2 contractions) (low volume)
+  • 🟢 Revenue: 3Q avg 9.0% QoQ (-3.0% → 24.5% → 5.5%)
+  • 🟢 EPS: +125% YoY (strong earnings)
+  • ✓ Volume heavier on up days (3.8M vs 2.8M, ratio 1.38)
+  • ✓ Strong RS: 0.494 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - RXO
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +31.7%, QoQ: +5.5%)
+  QoQ Trend (last 4Q): +3.4% → -3.0% → +24.5% → +5.5%
+✓ EPS: STRONG growth (YoY: +125.0%, QoQ: +140.0%)
+  QoQ Trend (last 4Q): -237.5% → +22.2% → +76.2% → +140.0%
+• Margins: Stable/slightly up (13.2%, +0.6pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #2: EXPD | Score: 115.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $192.60
+🟢 Risk/Reward: 4.3:1 (Risk $14.55, Reward $62.15)
+Breakout: $199.84
+🟢 RS: 0.670
+🟢 VCP: 3 contractions: 4.2% → 5.8% → 3.5% (quality: 61/100)
+
+Key Reasons:
+  • Good Stage 2: 6.5% above 50 SMA
+  • SMAs rising strongly (50:0.069, 200:0.112)
+  • 🟡 VCP Breakout (3 contractions) (low volume)
+  • 🟢 Revenue: 3Q avg 13.5% QoQ (-2.6% → 25.8% → 17.3%)
+  • 🟢 EPS: +62% YoY (strong earnings)
+  • ⚠ Volume heavier on down days (ratio 0.81 - distribution)
+  • ✓ Strong RS: 0.670 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - EXPD
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +41.9%, QoQ: +17.3%)
+  QoQ Trend (last 4Q): -1.3% → -2.6% → +25.8% → +17.3%
+✓ EPS: STRONG growth (YoY: +61.6%, QoQ: +30.5%)
+  QoQ Trend (last 4Q): -9.1% → +14.8% → +18.7% → +30.5%
+• Margins: Stable/slightly up (13.2%, +0.9pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #3: HNI | Score: 109.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $47.16
+🟢 Risk/Reward: 5.0:1 (Risk $3.01, Reward $15.05)
+Breakout: $48.13
+🟡 RS: 0.380
+🟢 VCP: 4 contractions: 9.9% → 7.3% → 7.1% → 7.4% (quality: 66/100)
+
+Key Reasons:
+  • Good Stage 2: 5.3% above 50 SMA
+  • SMAs rising strongly (50:0.082, 200:0.006)
+  • 🟡 VCP Breakout (4 contractions) (low volume)
+  • 🟢 Revenue: 3Q avg 23.0% QoQ (51.7% → 9.3% → 8.2%)
+  • 🟢 EPS: +40% YoY
+  • Inventory neutral (1.7% QoQ)
+  • ⚠ Volume heavier on down days (ratio 0.66 - distribution)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - HNI
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +132.9%, QoQ: +8.2%)
+  QoQ Trend (last 4Q): +29.9% → +51.7% → +9.3% → +8.2%
+✓ EPS: STRONG growth (YoY: +39.8%, QoQ: +75.7%)
+  QoQ Trend (last 4Q): -206.8% → +41.5% → +227.3% → +75.7%
+✗ Margins: CONTRACTING (42.6%, -1.4pp QoQ)
+• Inventory: Slight increase (+1.7% QoQ, ratio: 0.32)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #4: NVRI | Score: 109.3/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $23.09
+🟢 Risk/Reward: 4.0:1 (Risk $1.87, Reward $7.49)
+🟡 RS: 0.160
+
+Key Reasons:
+  • Strong Stage 2: 15.7% above 50 SMA
+  • SMAs rising strongly (50:0.248, 200:0.130)
+  • 🟢 Revenue: 3Q avg 27.8% QoQ (75.8% → -65.9% → 73.5%)
+  • 🟢 EPS: +111% YoY (strong earnings)
+  • Inventory neutral (-1.4% QoQ)
+  • ⚠ Volume heavier on down days (ratio 0.74 - distribution)
+  • ✓ Strong RS: 0.160 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - NVRI
+============================================================
+• Revenue: Modest growth (YoY: +0.1%, QoQ: +73.5%)
+  QoQ Trend (last 4Q): -3.7% → +75.8% → -65.9% → +73.5%
+✓ EPS: STRONG growth (YoY: +110.9%, QoQ: +100.6%)
+  QoQ Trend (last 4Q): N/A → N/A → -3645.9% → +100.6%
+✓ Margins: EXPANDING (23.5%, +107.9pp QoQ)
+• Inventory: Slight draw (-1.4% QoQ, ratio: 0.41)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #5: RS | Score: 108.8/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $410.81
+🟢 Risk/Reward: 6.8:1 (Risk $19.08, Reward $128.97)
+Breakout: $414.37
+🟡 RS: 0.154
+🟢 VCP: 4 contractions: 12.2% → 6.7% → 5.9% → 0.7% (quality: 74/100)
+
+Key Reasons:
+  • Good Stage 2: 3.6% above 50 SMA
+  • SMAs rising strongly (50:0.131, 200:0.109)
+  • 🟡 VCP Breakout (4 contractions) (low volume)
+  • 🟢 Revenue: 3Q avg 14.2% QoQ (15.1% → 15.0% → 12.6%)
+  • 🟢 EPS: +118% YoY (strong earnings)
+  • ⚠ Inventory building (6.8% QoQ)
+  • ⚠ Volume heavier on down days (ratio 0.59 - distribution)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - RS
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +42.8%, QoQ: +12.6%)
+  QoQ Trend (last 4Q): -4.2% → +15.1% → +15.0% → +12.6%
+✓ EPS: STRONG growth (YoY: +118.4%, QoQ: +24.6%)
+  QoQ Trend (last 4Q): -38.2% → +129.7% → +23.3% → +24.6%
+• Margins: Flat (27.9%, -0.2pp QoQ)
+• Inventory: Moderate build (+6.8% QoQ, ratio: 0.48)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #6: ATRC | Score: 108.5/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $59.43
+🟢 Risk/Reward: 3.0:1 (Risk $6.60, Reward $19.81)
+Breakout: $57.32
+🟡 RS: 0.141
+
+Key Reasons:
+  • Strong Stage 2: 15.2% above 50 SMA
+  • SMAs rising moderately
+  • 🟢 50 SMA Breakout (volume confirmed)
+  • 🟡 Revenue: 3Q avg 3.3% QoQ (0.5% → 8.7% → 0.6%)
+  • 🟢 EPS: +900% YoY (strong earnings)
+  • Inventory neutral (4.0% QoQ)
+  • ✓ Volume heavier on up days (1.2M vs 0.8M, ratio 1.60)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ATRC
+============================================================
+✓ Revenue: Growing well (YoY: +15.0%, QoQ: +0.6%)
+  QoQ Trend (last 4Q): +4.6% → +0.5% → +8.7% → +0.6%
+✓ EPS: STRONG growth (YoY: +900.0%, QoQ: -55.6%)
+  QoQ Trend (last 4Q): +500.0% → -100.0% → N/A → -55.6%
+• Margins: Stable/slightly up (77.3%, +0.0pp QoQ)
+• Inventory: Slight increase (+4.0% QoQ, ratio: 0.56)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #7: ACOG | Score: 107.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $8.80
+🟢 Risk/Reward: 3.0:1 (Risk $0.98, Reward $2.93)
+🟢 RS: 1.524
+
+Key Reasons:
+  • Strong Stage 2: 10.0% above 50 SMA
+  • SMAs rising moderately
+  • 🟢 Revenue: 3Q avg 32.4% QoQ (-1.7% → 26.5% → 72.4%)
+  • 🟢 EPS: +51% YoY (strong earnings)
+  • ⚠ Inventory building (5.8% QoQ)
+  • ✓ Volume heavier on up days (0.2M vs 0.1M, ratio 2.09)
+  • ✓ Strong RS: 1.524 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ACOG
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +267.6%, QoQ: +72.4%)
+  QoQ Trend (last 4Q): +71.4% → -1.7% → +26.5% → +72.4%
+✓ EPS: STRONG growth (YoY: +51.2%, QoQ: -25.0%)
+  QoQ Trend (last 4Q): +63.4% → N/A → N/A → -25.0%
+✓ Margins: EXPANDING (93.6%, +1.3pp QoQ)
+• Inventory: Moderate build (+5.8% QoQ, ratio: 1.05)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #8: SMP | Score: 107.1/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $42.26
+🟢 Risk/Reward: 5.5:1 (Risk $2.46, Reward $13.42)
+🟡 RS: 0.199
+
+Key Reasons:
+  • Strong Stage 2: 10.1% above 50 SMA
+  • SMAs rising strongly (50:0.316, 200:0.035)
+  • 🟢 Revenue: 3Q avg 9.9% QoQ (17.2% → 11.2% → 1.2%)
+  • 🟢 EPS: +410% YoY (strong earnings)
+  • ✓ Inventory drawing (-5.6% QoQ - strong demand)
+  • ⚠ Volume heavier on down days (ratio 0.85 - distribution)
+  • ✓ Strong RS: 0.199 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - SMP
+============================================================
+• Revenue: Modest growth (YoY: +1.8%, QoQ: +1.2%)
+  QoQ Trend (last 4Q): -22.8% → +17.2% → +11.2% → +1.2%
+✓ EPS: STRONG growth (YoY: +410.0%, QoQ: -53.4%)
+  QoQ Trend (last 4Q): +275.0% → +114.3% → +77.3% → -53.4%
+• Margins: Flat (32.6%, -0.2pp QoQ)
+✓ Inventory: DRAWING (-5.6% QoQ, ratio: 1.27)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #9: DHT | Score: 106.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $21.29
+🟢 Risk/Reward: 10.0:1 (Risk $0.66, Reward $6.59)
+🟢 RS: 0.951
+
+Key Reasons:
+  • Weak Stage 2: 1.4% above 50 SMA
+  • SMAs rising strongly (50:0.068, 200:0.255)
+  • 🟢 Revenue: 3Q avg 32.9% QoQ (29.4% → 52.8% → 16.6%)
+  • 🟢 EPS: +500% YoY (strong earnings)
+  • ⚠ Inventory building (8.1% QoQ)
+  • ✓ Volume heavier on up days (3.7M vs 2.5M, ratio 1.46)
+  • ✓ Strong RS: 0.951 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - DHT
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +209.7%, QoQ: +16.6%)
+  QoQ Trend (last 4Q): +34.3% → +29.4% → +52.8% → +16.6%
+✓ EPS: STRONG growth (YoY: +500.0%, QoQ: +36.6%)
+  QoQ Trend (last 4Q): +46.4% → +148.8% → +20.6% → +36.6%
+• Margins: Flat (73.1%, -0.2pp QoQ)
+• Inventory: Moderate build (+8.1% QoQ, ratio: 0.09)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #10: JRSH | Score: 106.8/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $6.92
+🟢 Risk/Reward: 4.6:1 (Risk $0.48, Reward $2.22)
+🟡 RS: 0.480
+
+Key Reasons:
+  • Strong Stage 2: 13.5% above 50 SMA
+  • SMAs rising strongly (50:0.646, 200:0.492)
+  • 🟢 Revenue: 3Q avg 6.6% QoQ (2.7% → 17.1% → 0.1%)
+  • 🟢 EPS: +300% YoY (strong earnings)
+  • ✓ Inventory drawing (-12.3% QoQ - strong demand)
+  • ⚠ Volume heavier on down days (ratio 0.77 - distribution)
+  • ✓ Strong RS: 0.480 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - JRSH
+============================================================
+✓ Revenue: Growing well (YoY: +19.8%, QoQ: +0.1%)
+  QoQ Trend (last 4Q): -0.5% → +2.7% → +17.1% → +0.1%
+✓ EPS: STRONG growth (YoY: +300.0%, QoQ: +23.1%)
+  QoQ Trend (last 4Q): +125.0% → +33.3% → +8.3% → +23.1%
+✓ Margins: EXPANDING (18.2%, +1.7pp QoQ)
+✓ Inventory: DRAWING (-12.3% QoQ, ratio: 0.46)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #11: SBC | Score: 105.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $5.96
+🟢 Risk/Reward: 3.0:1 (Risk $0.66, Reward $1.99)
+🟢 RS: 0.990
+
+Key Reasons:
+  • Strong Stage 2: 19.9% above 50 SMA
+  • SMAs rising strongly (50:0.551, 200:0.174)
+  • 🟢 Revenue: 3Q avg 14.1% QoQ (8.8% → 14.2% → 19.1%)
+  • 🟢 EPS: +25% YoY
+  • Inventory neutral (-1.0% QoQ)
+  • ✓ Volume heavier on up days (0.4M vs 0.2M, ratio 1.69)
+  • ✓ Strong RS: 0.990 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - SBC
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +35.1%, QoQ: +19.1%)
+  QoQ Trend (last 4Q): -8.7% → +8.8% → +14.2% → +19.1%
+✓ EPS: Growing (YoY: +25.0%, QoQ: +50.0%)
+  QoQ Trend (last 4Q): +16.7% → -21.4% → -9.1% → +50.0%
+✗ Margins: CONTRACTING (72.0%, -1.1pp QoQ)
+• Inventory: Slight draw (-1.0% QoQ, ratio: 0.05)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #12: TRGP | Score: 105.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $286.33
+🟢 Risk/Reward: 3.6:1 (Risk $25.71, Reward $93.61)
+🟢 RS: 0.563
+🟢 VCP: 3 contractions: 10.8% → 10.0% → 17.5% (quality: 67/100)
+
+Key Reasons:
+  • Good Stage 2: 7.9% above 50 SMA
+  • SMAs rising weakly
+  • 🟢 Revenue: 3Q avg 11.8% QoQ (1.0% → 8.4% → 26.1%)
+  • 🟢 EPS: +38% YoY
+  • ⚠ Inventory building (9.7% QoQ)
+  • ✓ Volume heavier on up days (2.2M vs 1.2M, ratio 1.76)
+  • ✓ Strong RS: 0.563 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - TRGP
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +34.9%, QoQ: +26.1%)
+  QoQ Trend (last 4Q): -2.3% → +1.0% → +8.4% → +26.1%
+✓ EPS: STRONG growth (YoY: +38.2%, QoQ: -14.1%)
+  QoQ Trend (last 4Q): +15.4% → -13.0% → +60.2% → -14.1%
+✗ Margins: CONTRACTING (27.9%, -10.1pp QoQ)
+• Inventory: Moderate build (+9.7% QoQ, ratio: 0.06)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: margins contracting
+
+
+################################################################################
+⭐ BUY #13: CSX | Score: 105.3/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $49.26
+🟢 Risk/Reward: 5.0:1 (Risk $3.14, Reward $15.72)
+🟡 RS: 0.307
+🟢 VCP: 5 contractions (last 4): 7.8% → 3.6% → 8.0% → 7.3% (quality: 68/100)
+
+Key Reasons:
+  • Good Stage 2: 5.3% above 50 SMA
+  • SMAs rising strongly (50:0.110, 200:0.128)
+  • 🟡 Revenue: 3Q avg 4.8% QoQ (-0.7% → 13.0% → 2.1%)
+  • 🟢 EPS: +54% YoY (strong earnings)
+  • Inventory neutral (-1.2% QoQ)
+  • ✓ Volume heavier on up days (10.9M vs 4.2M, ratio 2.56)
+  • ✓ Strong RS: 0.307 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - CSX
+============================================================
+✓ Revenue: Growing well (YoY: +12.0%, QoQ: +2.1%)
+  QoQ Trend (last 4Q): -2.2% → -0.7% → +13.0% → +2.1%
+✓ EPS: STRONG growth (YoY: +54.1%, QoQ: +5.6%)
+  QoQ Trend (last 4Q): +4.6% → +11.1% → +25.6% → +5.6%
+• Margins: Stable/slightly up (39.1%, +0.8pp QoQ)
+• Inventory: Slight draw (-1.2% QoQ, ratio: 0.10)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #14: RCEL | Score: 104.7/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $14.86
+🟢 Risk/Reward: 3.7:1 (Risk $1.32, Reward $4.85)
+🟡 RS: 0.028
+
+Key Reasons:
+  • Good Stage 2: 8.2% above 50 SMA
+  • SMAs rising strongly (50:0.824, 200:0.815)
+  • 🟢 Revenue: 3Q avg 14.1% QoQ (9.3% → 12.7% → 20.3%)
+  • 🟢 EPS: +57% YoY (strong earnings)
+  • ✓ Inventory drawing (-9.2% QoQ - strong demand)
+  • ⚠ Volume heavier on down days (ratio 0.80 - distribution)
+  • Neutral RS: 0.028
+
+============================================================
+FUNDAMENTAL SNAPSHOT - RCEL
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +53.1%, QoQ: +20.3%)
+  QoQ Trend (last 4Q): +3.2% → +9.3% → +12.7% → +20.3%
+✓ EPS: STRONG growth (YoY: +56.5%, QoQ: +20.0%)
+  QoQ Trend (last 4Q): +17.4% → +7.9% → +28.6% → +20.0%
+✓ Margins: EXPANDING (84.0%, +2.1pp QoQ)
+✓ Inventory: DRAWING (-9.2% QoQ, ratio: 0.18)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #15: ZETA | Score: 104.3/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $32.75
+🟢 Risk/Reward: 3.8:1 (Risk $2.80, Reward $10.66)
+🟡 RS: 0.301
+
+Key Reasons:
+  • Good Stage 2: 7.5% above 50 SMA
+  • SMAs rising strongly (50:0.197, 200:0.351)
+  • 🟢 Revenue: 3Q avg 7.8% QoQ (0.4% → 11.7% → 11.3%)
+  • 🟢 EPS: +1016% YoY (strong earnings)
+  • Volume pattern neutral (ratio 0.95)
+  • ✓ Strong RS: 0.301 (outperforming SPY)
+  • 🟢 Good R/R: 3.8:1 ($10.66 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ZETA
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +46.1%, QoQ: +11.3%)
+  QoQ Trend (last 4Q): +17.0% → +0.4% → +11.7% → +11.3%
+✓ EPS: STRONG growth (YoY: +1016.2%, QoQ: +366.7%)
+  QoQ Trend (last 4Q): +274.8% → -324.6% → +150.0% → +366.7%
+✓ Margins: EXPANDING (60.3%, +1.2pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #16: PRVA | Score: 104.0/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $24.37
+🟢 Risk/Reward: 3.4:1 (Risk $2.34, Reward $8.01)
+🟢 RS: 0.677
+
+Key Reasons:
+  • Strong Stage 2: 16.5% above 50 SMA
+  • SMAs rising strongly (50:0.438, 200:0.062)
+  • 🟢 Revenue: 3Q avg 6.7% QoQ (11.6% → 4.8% → 3.8%)
+  • 🟢 EPS: +100% YoY (strong earnings)
+  • ✓ Volume heavier on up days (1.5M vs 1.1M, ratio 1.34)
+  • ✓ Strong RS: 0.677 (outperforming SPY)
+  • 🟢 Good R/R: 3.4:1 ($8.01 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - PRVA
+============================================================
+✓ Revenue: Growing well (YoY: +13.2%, QoQ: +3.8%)
+  QoQ Trend (last 4Q): -6.8% → +11.6% → +4.8% → +3.8%
+✓ EPS: STRONG growth (YoY: +100.0%, QoQ: +42.9%)
+  QoQ Trend (last 4Q): +40.0% → -71.4% → +250.0% → +42.9%
+• Margins: Stable/slightly up (10.4%, +0.5pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #17: TRNS | Score: 103.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $98.72
+🟢 Risk/Reward: 3.0:1 (Risk $10.97, Reward $32.91)
+🟡 RS: 0.316
+
+Key Reasons:
+  • Strong Stage 2: 17.0% above 50 SMA
+  • SMAs rising strongly (50:0.369, 200:0.186)
+  • 🟢 Revenue: 3Q avg 5.0% QoQ (6.5% → 4.1% → 4.5%)
+  • 🟢 EPS: +79% YoY (strong earnings)
+  • Inventory neutral (0.6% QoQ)
+  • ✓ Volume heavier on up days (0.1M vs 0.1M, ratio 1.36)
+  • ✓ Strong RS: 0.316 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - TRNS
+============================================================
+✓ Revenue: Growing well (YoY: +18.0%, QoQ: +4.5%)
+  QoQ Trend (last 4Q): +1.9% → +6.5% → +4.1% → +4.5%
+✓ EPS: STRONG growth (YoY: +78.6%, QoQ: +78.6%)
+  QoQ Trend (last 4Q): -185.7% → +275.0% → -33.3% → +78.6%
+• Margins: Stable/slightly up (33.6%, +0.5pp QoQ)
+• Inventory: Slight increase (+0.6% QoQ, ratio: 0.15)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #18: SCL | Score: 103.8/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $64.08
+🟢 Risk/Reward: 5.5:1 (Risk $3.73, Reward $20.34)
+🟡 RS: 0.217
+
+Key Reasons:
+  • Good Stage 2: 4.8% above 50 SMA
+  • SMAs rising strongly (50:0.119, 200:0.049)
+  • 🟢 Revenue: 3Q avg 7.8% QoQ (9.1% → 13.2% → 1.2%)
+  • 🟢 EPS: +66% YoY (strong earnings)
+  • Inventory neutral (4.8% QoQ)
+  • ✓ Volume heavier on up days (0.1M vs 0.1M, ratio 1.33)
+  • ✓ Strong RS: 0.217 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - SCL
+============================================================
+✓ Revenue: Growing well (YoY: +17.3%, QoQ: +1.2%)
+  QoQ Trend (last 4Q): -6.2% → +9.1% → +13.2% → +1.2%
+✓ EPS: STRONG growth (YoY: +66.0%, QoQ: -22.0%)
+  QoQ Trend (last 4Q): -53.2% → -922.7% → +155.2% → -22.0%
+✗ Margins: CONTRACTING (12.7%, -2.0pp QoQ)
+• Inventory: Slight increase (+4.8% QoQ, ratio: 0.49)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #19: CHYM | Score: 102.8/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $31.63
+🟢 Risk/Reward: 3.0:1 (Risk $3.51, Reward $10.54)
+🟢 RS: 0.548
+
+Key Reasons:
+  • Strong Stage 2: 15.3% above 50 SMA
+  • SMAs rising moderately
+  • 🟢 Revenue: 3Q avg 6.4% QoQ (8.6% → 3.5% → 7.2%)
+  • 🟢 EPS: +173% YoY (strong earnings)
+  • ✓ Volume heavier on up days (9.7M vs 4.4M, ratio 2.24)
+  • ✓ Strong RS: 0.548 (outperforming SPY)
+  • 🟢 Good R/R: 3.0:1 ($10.54 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - CHYM
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +32.1%, QoQ: +7.2%)
+  QoQ Trend (last 4Q): +9.7% → +8.6% → +3.5% → +7.2%
+✓ EPS: STRONG growth (YoY: +173.3%, QoQ: +57.1%)
+  QoQ Trend (last 4Q): +20.0% → +208.3% → -46.2% → +57.1%
+✓ Margins: EXPANDING (90.0%, +1.2pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #20: CRWD | Score: 102.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $242.25
+🟢 Risk/Reward: 3.0:1 (Risk $26.92, Reward $80.75)
+🟢 RS: 0.717
+
+Key Reasons:
+  • Strong Stage 2: 10.1% above 50 SMA
+  • SMAs rising weakly
+  • 🟢 Revenue: 3Q avg 6.0% QoQ (5.8% → 6.1% → 6.2%)
+  • 🟢 EPS: +113% YoY (strong earnings)
+  • ✓ Volume heavier on up days (17.2M vs 9.4M, ratio 1.83)
+  • ✓ Strong RS: 0.717 (outperforming SPY)
+  • 🟢 Good R/R: 3.0:1 ($80.75 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - CRWD
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +25.8%, QoQ: +6.2%)
+  QoQ Trend (last 4Q): +5.6% → +5.8% → +6.1% → +6.2%
+✓ EPS: STRONG growth (YoY: +112.9%, QoQ: -63.6%)
+  QoQ Trend (last 4Q): +54.8% → +207.1% → -26.7% → -63.6%
+• Margins: Flat (74.6%, -0.7pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #21: ASND | Score: 102.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $254.88
+🟢 Risk/Reward: 3.0:1 (Risk $28.32, Reward $84.96)
+🟢 RS: 0.590
+
+Key Reasons:
+  • Strong Stage 2: 13.6% above 50 SMA
+  • SMAs rising strongly (50:0.121, 200:0.096)
+  • 🟢 Revenue: 3Q avg 15.4% QoQ (-0.4% → 37.6% → 9.0%)
+  • 🟢 EPS: +208% YoY (strong earnings)
+  • ⚠ Inventory building (6.7% QoQ)
+  • Volume pattern neutral (ratio 0.90)
+  • ✓ Strong RS: 0.590 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ASND
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +73.0%, QoQ: +9.0%)
+  QoQ Trend (last 4Q): +15.9% → -0.4% → +37.6% → +9.0%
+✓ EPS: STRONG growth (YoY: +208.0%, QoQ: -61.8%)
+  QoQ Trend (last 4Q): +45.0% → +1872.7% → -71.0% → -61.8%
+• Margins: Stable/slightly up (92.3%, +0.5pp QoQ)
+• Inventory: Moderate build (+6.7% QoQ, ratio: 0.90)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #22: KIDS | Score: 102.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $31.13
+🟢 Risk/Reward: 3.8:1 (Risk $2.67, Reward $10.14)
+🟡 RS: 0.377
+
+Key Reasons:
+  • Strong Stage 2: 20.5% above 50 SMA
+  • SMAs rising strongly (50:0.798, 200:0.381)
+  • Moderately extended above 50 SMA
+  • 🟢 Revenue: 3Q avg 6.1% QoQ (-3.6% → 18.8% → 3.1%)
+  • 🟢 EPS: +50% YoY (strong earnings)
+  • Inventory neutral (3.1% QoQ)
+  • ✓ Volume heavier on up days (0.2M vs 0.2M, ratio 1.38)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - KIDS
+============================================================
+✓ Revenue: Growing well (YoY: +18.6%, QoQ: +3.1%)
+  QoQ Trend (last 4Q): +0.6% → -3.6% → +18.8% → +3.1%
+✓ EPS: STRONG growth (YoY: +50.0%, QoQ: +16.7%)
+  QoQ Trend (last 4Q): +14.0% → -4.7% → +33.3% → +16.7%
+• Margins: Stable/slightly up (74.3%, +0.0pp QoQ)
+• Inventory: Slight increase (+3.1% QoQ, ratio: 1.95)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #23: REGN | Score: 102.0/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $917.19
+🟢 Risk/Reward: 3.0:1 (Risk $101.91, Reward $305.73)
+🟢 RS: 0.630
+
+Key Reasons:
+  • Strong Stage 2: 17.9% above 50 SMA
+  • SMAs rising strongly (50:0.381, 200:0.129)
+  • 🟢 Revenue: 3Q avg 10.4% QoQ (-7.2% → 19.0% → 19.2%)
+  • 🟢 EPS: +35% YoY
+  • ✓ Inventory drawing (-35.4% QoQ - strong demand)
+  • ⚠ Volume heavier on down days (ratio 0.85 - distribution)
+  • ✓ Strong RS: 0.630 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - REGN
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +36.3%, QoQ: +19.2%)
+  QoQ Trend (last 4Q): +3.5% → -7.2% → +19.0% → +19.2%
+✓ EPS: STRONG growth (YoY: +35.5%, QoQ: +50.9%)
+  QoQ Trend (last 4Q): -42.3% → -14.1% → +81.2% → +50.9%
+✓ Margins: EXPANDING (88.8%, +2.2pp QoQ)
+✓ Inventory: DRAWING (-35.4% QoQ, ratio: 0.39)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #24: DCTH | Score: 101.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $18.73
+🟢 Risk/Reward: 3.0:1 (Risk $2.08, Reward $6.24)
+🟡 RS: 0.457
+
+Key Reasons:
+  • Strong Stage 2: 23.1% above 50 SMA
+  • SMAs rising strongly (50:0.456, 200:0.394)
+  • Moderately extended above 50 SMA
+  • 🟢 Revenue: 3Q avg 19.2% QoQ (20.6% → 16.6% → 20.5%)
+  • 🟢 EPS: +750% YoY (strong earnings)
+  • ✓ Inventory drawing (-10.3% QoQ - strong demand)
+  • ⚠ Volume heavier on down days (ratio 0.88 - distribution)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - DCTH
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +70.7%, QoQ: +20.5%)
+  QoQ Trend (last 4Q): +0.8% → +20.6% → +16.6% → +20.5%
+✓ EPS: STRONG growth (YoY: +750.0%, QoQ: +142.9%)
+  QoQ Trend (last 4Q): -350.0% → +40.0% → +333.3% → +142.9%
+• Margins: Flat (88.8%, -0.9pp QoQ)
+✓ Inventory: DRAWING (-10.3% QoQ, ratio: 0.30)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #25: CDNA | Score: 101.1/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $74.87
+🟢 Risk/Reward: 3.0:1 (Risk $8.32, Reward $24.96)
+🟡 RS: 0.332
+
+Key Reasons:
+  • Strong Stage 2: 13.8% above 50 SMA
+  • SMAs rising strongly (50:0.732, 200:0.750)
+  • 🟢 Revenue: 3Q avg 8.8% QoQ (8.6% → 12.1% → 5.6%)
+  • 🟢 EPS: +1067% YoY (strong earnings)
+  • ⚠ Inventory building rapidly (31.0% QoQ - demand concern)
+  • ✓ Volume heavier on up days (1.4M vs 0.9M, ratio 1.66)
+  • ✓ Strong RS: 0.332 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - CDNA
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +39.3%, QoQ: +5.6%)
+  QoQ Trend (last 4Q): +8.3% → +8.6% → +12.1% → +5.6%
+✓ EPS: STRONG growth (YoY: +1066.7%, QoQ: -83.1%)
+  QoQ Trend (last 4Q): -366.7% → +162.5% → +4040.0% → -83.1%
+✗ Margins: CONTRACTING (71.1%, -2.4pp QoQ)
+⚠ Inventory: BUILDING (+31.0% QoQ, ratio: 0.07)
+  → Potential demand weakness or production ramp
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: margins contracting, inventory building rapidly
+
+
+################################################################################
+⭐ BUY #26: MLAB | Score: 101.0/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $130.27
+🟢 Risk/Reward: 4.2:1 (Risk $10.02, Reward $42.09)
+🟢 RS: 0.528
+
+Key Reasons:
+  • Good Stage 2: 6.6% above 50 SMA
+  • SMAs rising strongly (50:0.151, 200:0.228)
+  • 🔴 Revenue: 3Q avg -1.4% QoQ (-2.2% → -5.6% → 3.7%)
+  • 🟢 EPS: +67% YoY (strong earnings)
+  • Inventory neutral (-2.5% QoQ)
+  • ✓ Volume heavier on up days (0.1M vs 0.1M, ratio 1.53)
+  • ✓ Strong RS: 0.528 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - MLAB
+============================================================
+• Revenue: Modest growth (YoY: +2.6%, QoQ: +3.7%)
+  QoQ Trend (last 4Q): +7.2% → -2.2% → -5.6% → +3.7%
+✓ EPS: STRONG growth (YoY: +66.7%, QoQ: +53.1%)
+  QoQ Trend (last 4Q): +44.4% → -215.4% → +165.3% → +53.1%
+• Margins: Flat (64.0%, -0.9pp QoQ)
+• Inventory: Slight draw (-2.5% QoQ, ratio: 0.43)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #27: CNI | Score: 100.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $122.34
+🟢 Risk/Reward: 5.7:1 (Risk $6.79, Reward $38.74)
+Breakout: $121.54
+🟡 RS: 0.242
+🟢 VCP: 4 contractions: 7.7% → 5.6% → 8.1% → 5.4% (quality: 77/100)
+
+Key Reasons:
+  • Good Stage 2: 4.5% above 50 SMA
+  • SMAs rising strongly (50:0.083, 200:0.112)
+  • 🟡 VCP Breakout (4 contractions) (low volume)
+  • 🟡 Revenue: 3Q avg 2.3% QoQ (-1.9% → 8.5% → 0.4%)
+  • 🟡 EPS: +9% YoY
+  • Inventory neutral (1.3% QoQ)
+  • ✓ Volume heavier on up days (1.5M vs 0.9M, ratio 1.54)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - CNI
+============================================================
+✓ Revenue: Growing well (YoY: +14.5%, QoQ: +0.4%)
+  QoQ Trend (last 4Q): +7.2% → -1.9% → +8.5% → +0.4%
+• EPS: Slight growth (YoY: +9.3%, QoQ: -2.9%)
+  QoQ Trend (last 4Q): +10.9% → -7.9% → +10.2% → -2.9%
+• Margins: Stable/slightly up (42.0%, +0.6pp QoQ)
+• Inventory: Slight increase (+1.3% QoQ, ratio: 0.18)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #28: SEZL | Score: 100.6/125
+################################################################################
+Phase: 2
+🟡 Entry Quality: Extended
+Stop Loss: $135.78
+🟢 Risk/Reward: 3.0:1 (Risk $15.09, Reward $45.26)
+🟡 RS: 0.082
+
+Key Reasons:
+  • Strong Stage 2: 11.7% above 50 SMA
+  • SMAs rising strongly (50:0.503, 200:0.372)
+  • 🟢 Revenue: 3Q avg 8.7% QoQ (4.4% → 10.4% → 11.2%)
+  • 🟢 EPS: +84% YoY (strong earnings)
+  • ✓ Volume heavier on up days (0.7M vs 0.4M, ratio 1.63)
+  • Positive RS: 0.082
+  • 🟢 Good R/R: 3.0:1 ($45.26 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - SEZL
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +42.6%, QoQ: +11.2%)
+  QoQ Trend (last 4Q): +11.2% → +4.4% → +10.4% → +11.2%
+✓ EPS: STRONG growth (YoY: +84.0%, QoQ: +17.9%)
+  QoQ Trend (last 4Q): N/A → N/A → -20.4% → +17.9%
+✓ Margins: EXPANDING (77.2%, +3.1pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #29: RYTM | Score: 100.5/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $110.28
+🟢 Risk/Reward: 3.3:1 (Risk $11.13, Reward $36.42)
+🟢 RS: 0.590
+
+Key Reasons:
+  • Strong Stage 2: 19.4% above 50 SMA
+  • SMAs rising strongly (50:0.297, 200:0.064)
+  • 🟢 Revenue: 3Q avg 17.6% QoQ (5.0% → 18.5% → 29.3%)
+  • 🟢 EPS: +26% YoY
+  • Inventory neutral (2.2% QoQ)
+  • ⚠ Volume heavier on down days (ratio 0.83 - distribution)
+  • ✓ Strong RS: 0.590 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - RYTM
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +79.6%, QoQ: +29.3%)
+  QoQ Trend (last 4Q): +11.6% → +5.0% → +18.5% → +29.3%
+✓ EPS: STRONG growth (YoY: +25.6%, QoQ: +16.4%)
+  QoQ Trend (last 4Q): +11.0% → -13.7% → +12.0% → +16.4%
+• Margins: Flat (86.8%, -0.7pp QoQ)
+• Inventory: Slight increase (+2.2% QoQ, ratio: 0.34)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #30: DD | Score: 100.3/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $145.15
+🟢 Risk/Reward: 3.0:1 (Risk $16.13, Reward $48.38)
+🟡 RS: 0.403
+
+Key Reasons:
+  • Strong Stage 2: 13.8% above 50 SMA
+  • SMAs rising strongly (50:0.343, 200:0.048)
+  • 🔴 Revenue: 3Q avg nan% QoQ (-189.8% → nan% → nan%)
+  • 🟢 EPS: +203% YoY (strong earnings)
+  • Inventory neutral (2.4% QoQ)
+  • ⚠ Volume heavier on down days (ratio 0.37 - distribution)
+  • ✓ Strong RS: 0.403 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - DD
+============================================================
+• Revenue: Modest growth (YoY: +4.1%, QoQ: N/A)
+  QoQ Trend (last 4Q): -204.2% → -189.8% → N/A → N/A
+✓ EPS: STRONG growth (YoY: +203.4%, QoQ: -13.3%)
+  QoQ Trend (last 4Q): -2.3% → +230.0% → -10.3% → -13.3%
+✗ Margins: CONTRACTING (35.7%, nanpp QoQ)
+• Inventory: Slight increase (+2.4% QoQ, ratio: 0.66)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #31: GKOS | Score: 100.3/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $238.79
+🟢 Risk/Reward: 3.0:1 (Risk $26.53, Reward $79.60)
+🟢 RS: 0.894
+
+Key Reasons:
+  • Strong Stage 2: 27.1% above 50 SMA
+  • SMAs rising strongly (50:0.820, 200:0.448)
+  • Moderately extended above 50 SMA
+  • 🟢 Revenue: 3Q avg 14.1% QoQ (5.2% → 23.3% → 13.7%)
+  • 🟢 EPS: +111% YoY (strong earnings)
+  • Inventory neutral (2.9% QoQ)
+  • Volume pattern neutral (ratio 0.92)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - GKOS
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +58.0%, QoQ: +13.7%)
+  QoQ Trend (last 4Q): +7.2% → +5.2% → +23.3% → +13.7%
+✓ EPS: STRONG growth (YoY: +110.7%, QoQ: +109.7%)
+  QoQ Trend (last 4Q): -728.6% → +85.3% → +8.8% → +109.7%
+✓ Margins: EXPANDING (85.2%, +3.6pp QoQ)
+• Inventory: Slight increase (+2.9% QoQ, ratio: 0.29)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #32: RBRK | Score: 100.3/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $114.91
+🟢 Risk/Reward: 5.1:1 (Risk $7.13, Reward $36.61)
+🟡 RS: 0.424
+
+Key Reasons:
+  • Good Stage 2: 5.1% above 50 SMA
+  • SMAs rising strongly (50:0.206, 200:0.341)
+  • 🟢 Revenue: 3Q avg 6.9% QoQ (7.9% → 2.5% → 10.4%)
+  • 🟢 EPS: +39% YoY
+  • Inventory neutral (-4.1% QoQ)
+  • ⚠ Volume heavier on down days (ratio 0.43 - distribution)
+  • ✓ Strong RS: 0.424 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - RBRK
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +37.9%, QoQ: +10.4%)
+  QoQ Trend (last 4Q): +13.0% → +7.9% → +2.5% → +10.4%
+✓ EPS: STRONG growth (YoY: +38.8%, QoQ: -42.9%)
+  QoQ Trend (last 4Q): +34.7% → -34.4% → +51.2% → -42.9%
+✗ Margins: CONTRACTING (78.4%, -2.1pp QoQ)
+• Inventory: Slight draw (-4.1% QoQ, ratio: 0.02)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: margins contracting
+
+
+################################################################################
+⭐ BUY #33: ENTG | Score: 100.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $147.01
+🟢 Risk/Reward: 3.6:1 (Risk $13.32, Reward $48.10)
+🟢 RS: 0.701
+
+Key Reasons:
+  • Good Stage 2: 8.0% above 50 SMA
+  • SMAs rising strongly (50:0.063, 200:0.069)
+  • 🔴 Revenue: 3Q avg nan% QoQ (-1.5% → nan% → nan%)
+  • 🟢 EPS: +124% YoY (strong earnings)
+  • ⚠ Inventory building rapidly (19.3% QoQ - demand concern)
+  • ✓ Volume heavier on up days (3.8M vs 2.1M, ratio 1.82)
+  • ✓ Strong RS: 0.701 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ENTG
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +24.6%, QoQ: N/A)
+  QoQ Trend (last 4Q): +2.1% → -1.5% → N/A → N/A
+✓ EPS: STRONG growth (YoY: +123.9%, QoQ: +68.9%)
+  QoQ Trend (last 4Q): -30.4% → +87.5% → +1.7% → +68.9%
+✗ Margins: CONTRACTING (49.7%, nanpp QoQ)
+⚠ Inventory: BUILDING (+19.3% QoQ, ratio: 0.77)
+  → Potential demand weakness or production ramp
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: inventory building rapidly
+
+
+################################################################################
+⭐ BUY #34: AMPH | Score: 99.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $27.65
+🟢 Risk/Reward: 7.7:1 (Risk $1.12, Reward $8.63)
+🟡 RS: 0.330
+
+Key Reasons:
+  • Good Stage 2: 4.7% above 50 SMA
+  • SMAs rising strongly (50:0.427, 200:0.030)
+  • 🟡 Revenue: 3Q avg 4.6% QoQ (-6.5% → 7.4% → 12.9%)
+  • 🟢 EPS: +135% YoY (strong earnings)
+  • Inventory neutral (-3.3% QoQ)
+  • ⚠ Volume heavier on down days (ratio 0.80 - distribution)
+  • ✓ Strong RS: 0.330 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - AMPH
+============================================================
+• Revenue: Modest growth (YoY: +8.2%, QoQ: +12.9%)
+  QoQ Trend (last 4Q): -4.6% → -6.5% → +7.4% → +12.9%
+✓ EPS: STRONG growth (YoY: +135.1%, QoQ: +29.9%)
+  QoQ Trend (last 4Q): +37.8% → -72.5% → +378.6% → +29.9%
+✗ Margins: CONTRACTING (48.0%, -2.8pp QoQ)
+• Inventory: Slight draw (-3.3% QoQ, ratio: 0.84)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: margins contracting
+
+
+################################################################################
+⭐ BUY #35: CBRL | Score: 99.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $69.68
+🟢 Risk/Reward: 4.1:1 (Risk $5.47, Reward $22.55)
+🟢 RS: 1.069
+
+Key Reasons:
+  • Strong Stage 2: 13.7% above 50 SMA
+  • SMAs rising strongly (50:0.747, 200:0.453)
+  • 🟡 Revenue: 3Q avg 2.5% QoQ (9.7% → -8.9% → 6.5%)
+  • 🟢 EPS: +80% YoY (strong earnings)
+  • ✓ Inventory drawing (-8.9% QoQ - strong demand)
+  • ⚠ Volume heavier on down days (ratio 0.66 - distribution)
+  • ✓ Strong RS: 1.069 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - CBRL
+============================================================
+✗ Revenue: DETERIORATING (YoY: -2.2%, QoQ: +6.5%)
+  QoQ Trend (last 4Q): -8.2% → +9.7% → -8.9% → +6.5%
+✓ EPS: STRONG growth (YoY: +80.0%, QoQ: -71.6%)
+  QoQ Trend (last 4Q): -466.7% → +105.5% → +3066.7% → -71.6%
+✓ Margins: EXPANDING (33.8%, +1.9pp QoQ)
+✓ Inventory: DRAWING (-8.9% QoQ, ratio: 0.19)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: revenue declining
+✗ Fundamentals CONTRADICT technical breakout
+
+
+################################################################################
+⭐ BUY #36: TOST | Score: 98.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $32.26
+🟢 Risk/Reward: 3.6:1 (Risk $2.89, Reward $10.55)
+🟡 RS: 0.252
+
+Key Reasons:
+  • Good Stage 2: 7.9% above 50 SMA
+  • SMAs rising strongly (50:0.103, 200:0.079)
+  • 🟢 Revenue: 3Q avg 6.9% QoQ (-0.2% → 17.1% → 3.8%)
+  • 🟢 EPS: +81% YoY (strong earnings)
+  • ⚠ Inventory building (12.4% QoQ)
+  • ✓ Volume heavier on up days (10.2M vs 7.6M, ratio 1.34)
+  • ✓ Strong RS: 0.252 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - TOST
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +21.3%, QoQ: +3.8%)
+  QoQ Trend (last 4Q): +0.0% → -0.2% → +17.1% → +3.8%
+✓ EPS: STRONG growth (YoY: +81.2%, QoQ: +11.5%)
+  QoQ Trend (last 4Q): +0.0% → +25.0% → +30.0% → +11.5%
+• Margins: Stable/slightly up (27.4%, +0.4pp QoQ)
+⚠ Inventory: BUILDING (+12.4% QoQ, ratio: 0.12)
+  → Potential demand weakness or production ramp
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #37: ELF | Score: 98.8/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $111.38
+🟢 Risk/Reward: 3.0:1 (Risk $12.38, Reward $37.13)
+🟡 RS: 0.277
+
+Key Reasons:
+  • Strong Stage 2: 10.9% above 50 SMA
+  • SMAs rising strongly (50:0.241, 200:0.187)
+  • 🟡 Revenue: 3Q avg 2.4% QoQ (-8.2% → 6.7% → 8.6%)
+  • 🟢 EPS: +900% YoY (strong earnings)
+  • ⚠ Inventory building (5.6% QoQ)
+  • ✓ Volume heavier on up days (1.5M vs 0.7M, ratio 2.11)
+  • ✓ Strong RS: 0.277 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ELF
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +51.4%, QoQ: +8.6%)
+  QoQ Trend (last 4Q): +42.3% → -8.2% → +6.7% → +8.6%
+✓ EPS: STRONG growth (YoY: +900.0%, QoQ: -55.4%)
+  QoQ Trend (last 4Q): +1200.0% → -229.2% → +233.3% → -55.4%
+✗ Margins: CONTRACTING (71.1%, -12.1pp QoQ)
+• Inventory: Moderate build (+5.6% QoQ, ratio: 0.50)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: margins contracting
+
+
+################################################################################
+⭐ BUY #38: FWONA | Score: 98.8/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $98.74
+🟢 Risk/Reward: 4.0:1 (Risk $8.11, Reward $32.06)
+🟡 RS: 0.254
+
+Key Reasons:
+  • Strong Stage 2: 15.1% above 50 SMA
+  • SMAs rising strongly (50:0.347, 200:0.141)
+  • 🟡 Revenue: 3Q avg 2.3% QoQ (-55.8% → 31.4% → 31.3%)
+  • 🟢 EPS: +79% YoY (strong earnings)
+  • Volume slightly heavier on up days (ratio 1.22)
+  • ✓ Strong RS: 0.254 (outperforming SPY)
+  • 🟢 Good R/R: 4.0:1 ($32.06 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - FWONA
+============================================================
+✓ Revenue: Growing well (YoY: +13.0%, QoQ: +31.3%)
+  QoQ Trend (last 4Q): +48.3% → -55.8% → +31.4% → +31.3%
+✓ EPS: STRONG growth (YoY: +79.2%, QoQ: +2050.0%)
+  QoQ Trend (last 4Q): N/A → N/A → -33.3% → +2050.0%
+✓ Margins: EXPANDING (40.3%, +5.1pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #39: LTH | Score: 98.8/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $45.37
+🟢 Risk/Reward: 3.8:1 (Risk $3.85, Reward $14.77)
+🟡 RS: 0.411
+
+Key Reasons:
+  • Strong Stage 2: 11.6% above 50 SMA
+  • SMAs rising strongly (50:0.272, 200:0.245)
+  • 🟢 Revenue: 3Q avg 6.3% QoQ (5.9% → 9.8% → 3.2%)
+  • 🟡 EPS: +2% YoY
+  • ✓ Inventory drawing (-6.3% QoQ - strong demand)
+  • Volume slightly heavier on up days (ratio 1.18)
+  • ✓ Strong RS: 0.411 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - LTH
+============================================================
+✓ Revenue: Growing well (YoY: +14.2%, QoQ: +3.2%)
+  QoQ Trend (last 4Q): -4.8% → +5.9% → +9.8% → +3.2%
+• EPS: Slight growth (YoY: +2.2%, QoQ: +2.2%)
+  QoQ Trend (last 4Q): +20.0% → -27.8% → +15.4% → +2.2%
+• Margins: Flat (46.9%, -0.7pp QoQ)
+✓ Inventory: DRAWING (-6.3% QoQ, ratio: 0.07)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #40: VIA | Score: 98.7/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $43.03
+🟢 Risk/Reward: 8.5:1 (Risk $1.58, Reward $13.38)
+🟢 RS: 0.870
+
+Key Reasons:
+  • Strong Stage 2: 17.6% above 50 SMA
+  • SMAs rising strongly (50:1.065, 200:0.548)
+  • 🟢 Revenue: 3Q avg 6.5% QoQ (7.2% → 6.5% → 5.8%)
+  • 🟢 EPS: +50% YoY (strong earnings)
+  • ⚠ Volume heavier on down days (ratio 0.70 - distribution)
+  • ✓ Strong RS: 0.870 (outperforming SPY)
+  • 🟢 Outstanding R/R: 8.5:1 ($13.38 upside, $1.58 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - VIA
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +30.9%, QoQ: +5.8%)
+  QoQ Trend (last 4Q): +8.4% → +7.2% → +6.5% → +5.8%
+✓ EPS: STRONG growth (YoY: +50.4%, QoQ: +4.2%)
+  QoQ Trend (last 4Q): N/A → N/A → +4.0% → +4.2%
+• Margins: Flat (40.0%, -1.0pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #41: ZYME | Score: 98.7/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $27.34
+🟢 Risk/Reward: 4.0:1 (Risk $2.21, Reward $8.86)
+🟡 RS: 0.293
+
+Key Reasons:
+  • Good Stage 2: 7.0% above 50 SMA
+  • SMAs rising moderately
+  • 🟢 Revenue: 3Q avg 1857.9% QoQ (-4.3% → 90.6% → 5487.4%)
+  • 🟢 EPS: +977% YoY (strong earnings)
+  • ⚠ Volume heavier on down days (ratio 0.83 - distribution)
+  • ✓ Strong RS: 0.293 (outperforming SPY)
+  • 🟢 Excellent R/R: 4.0:1 ($8.86 upside, $2.21 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ZYME
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +828.7%, QoQ: +5487.4%)
+  QoQ Trend (last 4Q): -90.9% → -4.3% → +90.6% → +5487.4%
+✓ EPS: STRONG growth (YoY: +976.9%, QoQ: +467.7%)
+  QoQ Trend (last 4Q): -111.5% → -7.3% → -5.1% → +467.7%
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #42: EVRG | Score: 98.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $85.34
+🟢 Risk/Reward: 9.8:1 (Risk $2.71, Reward $26.41)
+🟡 RS: 0.198
+🟡 VCP: 12 contractions (last 4): 3.9% → 5.6% → 6.7% → 4.2% (quality: 54/100)
+
+Key Reasons:
+  • Good Stage 2: 4.9% above 50 SMA
+  • SMAs rising strongly (50:0.170, 200:0.072)
+  • 🟢 Revenue: 3Q avg 17.1% QoQ (7.7% → 3.9% → 39.8%)
+  • 🟢 EPS: +28% YoY
+  • Inventory neutral (-1.4% QoQ)
+  • Volume slightly heavier on up days (ratio 1.15)
+  • ✓ Strong RS: 0.198 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - EVRG
+============================================================
+✓ Revenue: Growing well (YoY: +15.8%, QoQ: +39.8%)
+  QoQ Trend (last 4Q): -26.0% → +7.7% → +3.9% → +39.8%
+✓ EPS: STRONG growth (YoY: +27.6%, QoQ: +184.6%)
+  QoQ Trend (last 4Q): N/A → N/A → +42.2% → +184.6%
+✓ Margins: EXPANDING (58.2%, +5.4pp QoQ)
+• Inventory: Slight draw (-1.4% QoQ, ratio: 0.41)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #43: NBIX | Score: 98.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $157.46
+🟢 Risk/Reward: 3.0:1 (Risk $17.50, Reward $52.49)
+🟡 RS: 0.229
+
+Key Reasons:
+  • Strong Stage 2: 14.5% above 50 SMA
+  • SMAs rising strongly (50:0.157, 200:0.097)
+  • 🟢 Revenue: 3Q avg 12.0% QoQ (1.1% → 17.7% → 17.1%)
+  • 🔴 EPS: -4% YoY
+  • ✓ Inventory drawing (-36.6% QoQ - strong demand)
+  • ✓ Volume heavier on up days (3.4M vs 1.5M, ratio 2.26)
+  • ✓ Strong RS: 0.229 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - NBIX
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +41.2%, QoQ: +17.1%)
+  QoQ Trend (last 4Q): +1.3% → +1.1% → +17.7% → +17.1%
+✗ EPS: DECLINING (YoY: -3.9%, QoQ: +41.0%)
+  QoQ Trend (last 4Q): -27.5% → +29.1% → -27.2% → +41.0%
+• Margins: Stable/slightly up (97.6%, +0.1pp QoQ)
+✓ Inventory: DRAWING (-36.6% QoQ, ratio: 0.06)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: EPS declining
+✗ Fundamentals CONTRADICT technical breakout
+
+
+################################################################################
+⭐ BUY #44: RYZ | Score: 98.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $27.49
+🟢 Risk/Reward: 4.2:1 (Risk $2.12, Reward $8.88)
+🟡 RS: 0.071
+
+Key Reasons:
+  • Good Stage 2: 6.6% above 50 SMA
+  • SMAs rising strongly (50:0.254, 200:0.004)
+  • 🟢 Revenue: 3Q avg 26.1% QoQ (41.8% → 28.1% → 8.6%)
+  • 🟢 EPS: +233% YoY (strong earnings)
+  • ⚠ Inventory building (9.1% QoQ)
+  • Volume pattern neutral (ratio 1.02)
+  • Positive RS: 0.071
+
+============================================================
+FUNDAMENTAL SNAPSHOT - RYZ
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +87.5%, QoQ: +8.6%)
+  QoQ Trend (last 4Q): -4.9% → +41.8% → +28.1% → +8.6%
+✓ EPS: STRONG growth (YoY: +232.6%, QoQ: +103.3%)
+  QoQ Trend (last 4Q): -156.5% → +108.5% → +200.0% → +103.3%
+• Margins: Flat (17.2%, -0.6pp QoQ)
+• Inventory: Moderate build (+9.1% QoQ, ratio: 0.60)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #45: MEOH | Score: 98.1/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $63.20
+🟢 Risk/Reward: 5.5:1 (Risk $3.63, Reward $20.05)
+🔴 RS: -0.187
+
+Key Reasons:
+  • Good Stage 2: 4.7% above 50 SMA
+  • SMAs rising strongly (50:0.116, 200:0.145)
+  • 🟢 Revenue: 3Q avg 14.4% QoQ (0.5% → 43.3% → -0.6%)
+  • 🟢 EPS: +3900% YoY (strong earnings)
+  • ✓ Inventory drawing (-7.3% QoQ - strong demand)
+  • Volume pattern neutral (ratio 1.00)
+  • ⚠ Declining RS: -0.187 (underperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - MEOH
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +49.6%, QoQ: -0.6%)
+  QoQ Trend (last 4Q): +4.5% → +0.5% → +43.3% → -0.6%
+✓ EPS: STRONG growth (YoY: +3900.0%, QoQ: +39.6%)
+  QoQ Trend (last 4Q): -1177.8% → +84.3% → +1461.1% → +39.6%
+✗ Margins: CONTRACTING (37.0%, -8.7pp QoQ)
+✓ Inventory: DRAWING (-7.3% QoQ, ratio: 0.39)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: margins contracting
+
+
+################################################################################
+⭐ BUY #46: QNST | Score: 98.1/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $17.81
+🟢 Risk/Reward: 3.2:1 (Risk $1.86, Reward $5.90)
+🟡 RS: 0.070
+
+Key Reasons:
+  • Strong Stage 2: 13.5% above 50 SMA
+  • SMAs rising strongly (50:0.101, 200:0.226)
+  • 🟢 Revenue: 3Q avg 13.2% QoQ (20.3% → 8.0% → 11.4%)
+  • 🟢 EPS: +262% YoY (strong earnings)
+  • ⚠ Volume heavier on down days (ratio 0.82 - distribution)
+  • Positive RS: 0.070
+  • 🟢 Good R/R: 3.2:1 ($5.90 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - QNST
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +45.8%, QoQ: +11.4%)
+  QoQ Trend (last 4Q): +0.7% → +20.3% → +8.0% → +11.4%
+✓ EPS: STRONG growth (YoY: +262.5%, QoQ: -12.1%)
+  QoQ Trend (last 4Q): +987.5% → -85.1% → +153.8% → -12.1%
+• Margins: Flat (12.8%, -0.5pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #47: GFF | Score: 97.7/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $100.53
+🟢 Risk/Reward: 5.7:1 (Risk $5.64, Reward $31.85)
+🟡 RS: 0.346
+
+Key Reasons:
+  • Good Stage 2: 6.5% above 50 SMA
+  • SMAs rising strongly (50:0.203, 200:0.100)
+  • 🔴 Revenue: 3Q avg -7.6% QoQ (-2.0% → -35.0% → 14.1%)
+  • 🟢 EPS: +143% YoY (strong earnings)
+  • Inventory neutral (0.7% QoQ)
+  • ✓ Volume heavier on up days (0.6M vs 0.2M, ratio 2.34)
+  • ✓ Strong RS: 0.346 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - GFF
+============================================================
+• Revenue: Modest growth (YoY: +7.0%, QoQ: +14.1%)
+  QoQ Trend (last 4Q): +47.3% → -2.0% → -35.0% → +14.1%
+✓ EPS: STRONG growth (YoY: +143.0%, QoQ: +171.4%)
+  QoQ Trend (last 4Q): +135.8% → +48.4% → -70.2% → +171.4%
+✓ Margins: EXPANDING (47.0%, +1.4pp QoQ)
+• Inventory: Slight increase (+0.7% QoQ, ratio: 0.39)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #48: NAVN | Score: 97.7/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $26.68
+🟢 Risk/Reward: 3.0:1 (Risk $2.96, Reward $8.89)
+🟢 RS: 1.098
+
+Key Reasons:
+  • Strong Stage 2: 17.6% above 50 SMA
+  • SMAs rising strongly (50:0.232, 200:0.373)
+  • 🟢 Revenue: 3Q avg 6.9% QoQ (-8.7% → 23.8% → 5.7%)
+  • 🟢 EPS: +29% YoY
+  • ✓ Volume heavier on up days (3.4M vs 1.6M, ratio 2.17)
+  • ✓ Strong RS: 1.098 (outperforming SPY)
+  • 🟢 Good R/R: 3.0:1 ($8.89 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - NAVN
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +35.4%, QoQ: +5.7%)
+  QoQ Trend (last 4Q): +13.4% → -8.7% → +23.8% → +5.7%
+✓ EPS: STRONG growth (YoY: +29.3%, QoQ: -37.5%)
+  QoQ Trend (last 4Q): -482.7% → +68.0% → +72.4% → -37.5%
+• Margins: Stable/slightly up (74.1%, +0.1pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #49: ETON | Score: 97.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $64.83
+🟢 Risk/Reward: 3.0:1 (Risk $7.20, Reward $21.61)
+🟢 RS: 0.629
+
+Key Reasons:
+  • Strong Stage 2: 25.3% above 50 SMA
+  • SMAs rising strongly (50:0.238, 200:0.630)
+  • Moderately extended above 50 SMA
+  • 🟢 Revenue: 3Q avg 41.0% QoQ (14.0% → 54.9% → 54.1%)
+  • 🟢 EPS: +1614% YoY (strong earnings)
+  • ⚠ Inventory building (9.3% QoQ)
+  • Volume pattern neutral (ratio 0.96)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ETON
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +157.9%, QoQ: +54.1%)
+  QoQ Trend (last 4Q): -5.2% → +14.0% → +54.9% → +54.1%
+✓ EPS: STRONG growth (YoY: +1614.3%, QoQ: +202.9%)
+  QoQ Trend (last 4Q): +171.4% → +0.0% → +600.0% → +202.9%
+✓ Margins: EXPANDING (76.5%, +8.9pp QoQ)
+• Inventory: Moderate build (+9.3% QoQ, ratio: 0.19)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #50: FENC | Score: 97.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $13.29
+🟢 Risk/Reward: 3.0:1 (Risk $1.48, Reward $4.43)
+🟢 RS: 2.113
+
+Key Reasons:
+  • Strong Stage 2: 29.4% above 50 SMA
+  • SMAs rising strongly (50:0.330, 200:0.277)
+  • Moderately extended above 50 SMA
+  • 🟢 Revenue: 3Q avg 12.8% QoQ (10.6% → 9.7% → 18.3%)
+  • 🟢 EPS: +145% YoY (strong earnings)
+  • ⚠ Inventory building rapidly (27.9% QoQ - demand concern)
+  • ✓ Volume heavier on up days (0.5M vs 0.2M, ratio 1.92)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - FENC
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +85.2%, QoQ: +18.3%)
+  QoQ Trend (last 4Q): +29.1% → +10.6% → +9.7% → +18.3%
+✓ EPS: STRONG growth (YoY: +145.5%, QoQ: +400.0%)
+  QoQ Trend (last 4Q): +81.8% → -750.0% → +105.9% → +400.0%
+• Margins: Flat (96.0%, -0.3pp QoQ)
+⚠ Inventory: BUILDING (+27.9% QoQ, ratio: 0.13)
+  → Potential demand weakness or production ramp
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: inventory building rapidly
+
+
+================================================================================
+ADDITIONAL BUYS (359 more)
+================================================================================
+
+COST, COLM, OKTA, INTA, GIC, GNE, JAKK, TGT, FAST, MSGE
+EXPO, LMRI, FWONK, SBUX, RLGT, SMA, MAS, VSTS, ABNB, LUV
+OGE, LH, MDLZ, TBI, KO, CLMB, VYX, BB, LLY, EL
+IOT, URI, MAX, APPN, WAT, CON, LNG, GTN, ITRI, APG
+PUBM, AJG, CHD, TFX, BRZE, PANL, TBCH, DGX, AWK, HNGE
+HURN, RL, BBIO, CPAY, NDSN, HAE, HAS, KINS, FTV, IDXX
+CVLT, USFD, RPC, AIG, CMCO, TNL, FA, PKG, WELL, BHC
+ANF, WMG, ROP, AXGN, CHE, PCTY, TPC, SLAB, FTRE, CRVL
+IBN, GCMG, DIS, NATL, ED, ESQ, RMNI, ASO, MMM, SAFT
+BBY, CERT, RGA, YEXT, HEI, SUPN, ZS, BAX, CNK, BIIB
+CROX, PLUS, THC, VLTO, MSEX, AFG, AVPT, RCL, CHH, VAC
+MAC, ADT, CBLL, UNP, BSY, MANH, FMX, MA, GEHC, EG
+VFC, CCK, ACEL, RVTY, TLN, BOX, A, GPN, TYL, ULBI
+UNFI, CME, MGRC, DRH, KSS, MGNI, VCEL, PFGC, EXLS, TENB
+ALRM, DXC, ADUS, PG, AMRX, KDP, BMI, BOBS, ELAN, AIN
+III, ICE, PTRN, AMGN, BTSG, KNTK, AEYE, BILL, CTS, BEN
+EXEL, IEX, UVE, GDYN, TRUP, ABBV, GEN, HUM, SBRA, TIC
+PAYC, MO, V, VRSN, ATEN, FHI, OGN, PAYO, NRC, NTSK
+SIBN, KMB, GEO, LLYVA, FIGS, AOUT, CARS, FIZZ, ABM, ADP
+CHT, CSL, RDY, TGTX, SEI, SXC, WAB, FOXA, JJSF, APOG
+CB, MET, ULCC, CBOE, ITT, DEO, BALL, JLL, MCK, ECL
+SAIC, CTOS, PFE, CXT, TTC, BATRK, KFRC, QLYS, TXNM, WKC
+G, HOG, VRNS, CRAI, JKHY, RRC, FLS, CART, CINF, NSIT
+TASK, WAY, BWIN, LLYVK, SIRI, GILD, CTKB, DIN, FOX, NDAQ
+HLT, CSTL, MSCI, MEDP, RYAN, BRO, CAH, GRNT, RSG, USPH
+BAH, HCSG, CPA, FLGT, NSC, IBEX, SAIL, CRL, CTAS, LILA
+SKY, DFIN, TTAN, MORN, PACS, TMO, BDX, WTS, WEST, IBTA
+CL, GRDN, GSAT, ARDT, TREX, VTRS, CGON, J, KTB, MTD
+OMC, HZN, MSI, CUZ, JNJ, LNTH, UPBD, DORM, HRB, TGLS
+VRTX, FCN, TRV, AIZ, EHC, CARL, SJM, AGYS, COKE, AVNT
+FDS, S, GRMN, SI, DRI, CCSI, OABI, LYFT, DAL, PRTH
+CBC, CHDN, PSA, SG, ACHC, VERX, BLMN, DIBS, BLK, SWK
+PVH, PGNY, LEVI, SLDE, HQY, INN, BANF, REYN, LILAK, CRCT
+BTI, THG, PYPL, SWBI, CNO, CNNE, PPG, BLKB, CPK, DUOL
+AMG, VNT, CCI, SKWD, OUT, WRB, SPG, MOH, SGRY, FBIN
+KMI, MRSH, SEPN, SIGI, MD, ABSI, AXS, AMT, RLI
+
+
+================================================================================
+🔴 TOP SELL SIGNALS (Score >= 60) - 524 Total
+================================================================================
+
+
+################################################################################
+🚨 SELL #1: AGCC | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $13.68
+🔴 RS: -2.009
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 22.4%
+  • 50 SMA declining (slope: -0.3402)
+  • High volume breakdown: 2.0x
+  • Sharp RS decline: -2.01
+FUNDAMENTAL SNAPSHOT - AGCC
+No data available
+
+################################################################################
+🚨 SELL #2: DEI | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $9.78
+🟡 RS: -0.349
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 9.6%
+  • 50 SMA declining (slope: -0.1778)
+  • High volume breakdown: 2.2x
+  • Weak RS rollover: -0.35
+FUNDAMENTAL SNAPSHOT - DEI
+No data available
+
+################################################################################
+🚨 SELL #3: HOV | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $99.47
+🔴 RS: -1.309
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 31.2%
+  • 50 SMA declining (slope: -0.4944)
+  • High volume breakdown: 1.7x
+  • RS declining: -1.31
+FUNDAMENTAL SNAPSHOT - HOV
+No data available
+
+################################################################################
+🚨 SELL #4: LE | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $9.52
+🔴 RS: -1.100
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 33.0%
+  • 50 SMA declining (slope: -0.3580)
+  • High volume breakdown: 3.8x
+  • RS declining: -1.10
+FUNDAMENTAL SNAPSHOT - LE
+No data available
+
+################################################################################
+🚨 SELL #5: ORCL | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $125.20
+🔴 RS: -1.012
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 21.9%
+  • 50 SMA declining (slope: -0.5581)
+  • High volume breakdown: 1.6x
+  • RS declining: -1.01
+FUNDAMENTAL SNAPSHOT - ORCL
+No data available
+
+################################################################################
+🚨 SELL #6: RH | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $122.50
+🔴 RS: -1.638
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 19.8%
+  • 50 SMA declining (slope: -0.3337)
+  • High volume breakdown: 1.6x
+  • RS declining: -1.64
+FUNDAMENTAL SNAPSHOT - RH
+No data available
+
+################################################################################
+🚨 SELL #7: HL | Score: 95/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $14.38
+🟢 RS: 0.418
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 9.6%
+  • 50 SMA declining (slope: -0.9512)
+  • High volume breakdown: 1.6x
+  • RS still positive: 0.42
+FUNDAMENTAL SNAPSHOT - HL
+No data available
+
+################################################################################
+🚨 SELL #8: ZUMZ | Score: 95/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $14.06
+🟢 RS: 0.065
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 8.4%
+  • 50 SMA declining (slope: -0.2503)
+  • High volume breakdown: 4.3x
+  • RS still positive: 0.06
+FUNDAMENTAL SNAPSHOT - ZUMZ
+No data available
+
+################################################################################
+🚨 SELL #9: DGP | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $126.87
+🔴 RS: -0.572
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 12.8%
+  • 50 SMA declining (slope: -0.7288)
+  • Elevated volume: 1.5x
+  • Weak RS rollover: -0.57
+FUNDAMENTAL SNAPSHOT - DGP
+No data available
+
+################################################################################
+🚨 SELL #10: IDCC | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $304.20
+🔴 RS: -0.530
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 12.1%
+  • 50 SMA declining (slope: -0.4057)
+  • High volume breakdown: 2.7x
+  • Weak RS rollover: -0.53
+FUNDAMENTAL SNAPSHOT - IDCC
+No data available
+
+################################################################################
+🚨 SELL #11: IONQ | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $32.54
+🟢 RS: 1.669
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Below 50 SMA by 4.6%
+  • 50 SMA declining (slope: -0.7219)
+  • High volume breakdown: 2.2x
+  • RS still positive: 1.67
+FUNDAMENTAL SNAPSHOT - IONQ
+No data available
+
+################################################################################
+🚨 SELL #12: OXM | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $26.60
+🔴 RS: -0.912
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 14.0%
+  • 50 SMA declining (slope: -0.2803)
+  • Elevated volume: 1.4x
+  • Weak RS rollover: -0.91
+FUNDAMENTAL SNAPSHOT - OXM
+No data available
+
+################################################################################
+🚨 SELL #13: WAFD | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $28.66
+🔴 RS: -0.822
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 11.2%
+  • 50 SMA declining (slope: -0.4004)
+  • Elevated volume: 1.4x
+  • Weak RS rollover: -0.82
+FUNDAMENTAL SNAPSHOT - WAFD
+No data available
+
+################################################################################
+🚨 SELL #14: MNRO | Score: 85/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $11.74
+🔴 RS: -3.353
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 39.3%
+  • 50 SMA declining (slope: -0.5751)
+  • Elevated volume: 1.4x
+  • Sharp RS decline: -3.35
+FUNDAMENTAL SNAPSHOT - MNRO
+No data available
+
+################################################################################
+🚨 SELL #15: SAIA | Score: 85/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $336.91
+🟢 RS: 0.204
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Just below 50 SMA (0.1%)
+  • 50 SMA declining (slope: -0.0939)
+  • High volume breakdown: 1.8x
+  • RS still positive: 0.20
+FUNDAMENTAL SNAPSHOT - SAIA
+No data available
+
+################################################################################
+🚨 SELL #16: USNA | Score: 85/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $14.03
+🟡 RS: -0.247
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Below 50 SMA by 2.1%
+  • 50 SMA declining (slope: -0.2312)
+  • High volume breakdown: 2.1x
+  • Weak RS rollover: -0.25
+FUNDAMENTAL SNAPSHOT - USNA
+No data available
+
+################################################################################
+🚨 SELL #17: TRAK | Score: 82/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $7.07
+🔴 RS: -1.330
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 21.1%
+  • 50 SMA declining (slope: -0.4743)
+  • Moderate volume: 1.2x
+  • RS declining: -1.33
+FUNDAMENTAL SNAPSHOT - TRAK
+No data available
+
+################################################################################
+🚨 SELL #18: AB | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $33.35
+🟡 RS: -0.394
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 8.3%
+  • 50 SMA declining (slope: -0.2024)
+  • Moderate volume: 1.2x
+  • Weak RS rollover: -0.39
+FUNDAMENTAL SNAPSHOT - AB
+No data available
+
+################################################################################
+🚨 SELL #19: ABCB | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $80.96
+🟡 RS: -0.460
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 6.1%
+  • 50 SMA declining (slope: -0.0732)
+  • Moderate volume: 1.1x
+  • Weak RS rollover: -0.46
+FUNDAMENTAL SNAPSHOT - ABCB
+No data available
+
+################################################################################
+🚨 SELL #20: BLBD | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $56.42
+🔴 RS: -0.879
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 23.5%
+  • 50 SMA declining (slope: -0.1909)
+  • Moderate volume: 1.1x
+  • Weak RS rollover: -0.88
+FUNDAMENTAL SNAPSHOT - BLBD
+No data available
+
+################################################################################
+🚨 SELL #21: CCB | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $41.38
+🔴 RS: -0.701
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 12.5%
+  • 50 SMA declining (slope: -0.3751)
+  • Moderate volume: 1.2x
+  • Weak RS rollover: -0.70
+FUNDAMENTAL SNAPSHOT - CCB
+No data available
+
+################################################################################
+🚨 SELL #22: FHB | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $24.40
+🔴 RS: -0.577
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 7.9%
+  • 50 SMA declining (slope: -0.1416)
+  • Moderate volume: 1.2x
+  • Weak RS rollover: -0.58
+FUNDAMENTAL SNAPSHOT - FHB
+No data available
+
+################################################################################
+🚨 SELL #23: INFQ | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $9.48
+🟢 RS: 1.371
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Below 50 SMA by 2.7%
+  • 50 SMA declining (slope: -1.0463)
+  • Elevated volume: 1.5x
+  • RS still positive: 1.37
+FUNDAMENTAL SNAPSHOT - INFQ
+No data available
+
+################################################################################
+🚨 SELL #24: PHI | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $17.28
+🔴 RS: -0.671
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 16.2%
+  • 50 SMA declining (slope: -0.3028)
+  • Moderate volume: 1.3x
+  • Weak RS rollover: -0.67
+FUNDAMENTAL SNAPSHOT - PHI
+No data available
+
+################################################################################
+🚨 SELL #25: SNEX | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $54.27
+🔴 RS: -3.244
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 31.6%
+  • 50 SMA declining (slope: -0.7853)
+  • Low volume breakdown: 1.0x
+  • Sharp RS decline: -3.24
+FUNDAMENTAL SNAPSHOT - SNEX
+No data available
+
+################################################################################
+🚨 SELL #26: SOFI | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $15.14
+🔴 RS: -0.705
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 14.5%
+  • 50 SMA declining (slope: -0.4346)
+  • Moderate volume: 1.2x
+  • Weak RS rollover: -0.71
+FUNDAMENTAL SNAPSHOT - SOFI
+No data available
+
+################################################################################
+🔴 SELL #27: ABX | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $7.63
+🔴 RS: -1.973
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 22.0%
+  • 50 SMA declining (slope: -0.5212)
+  • Low volume breakdown: 0.3x
+  • RS declining: -1.97
+FUNDAMENTAL SNAPSHOT - ABX
+No data available
+
+################################################################################
+🔴 SELL #28: CORZ | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $13.90
+🔴 RS: -1.100
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 16.3%
+  • 50 SMA declining (slope: -0.6401)
+  • Low volume breakdown: 0.5x
+  • RS declining: -1.10
+FUNDAMENTAL SNAPSHOT - CORZ
+No data available
+
+################################################################################
+🔴 SELL #29: CTRN | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $46.49
+🔴 RS: -1.138
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 21.2%
+  • 50 SMA declining (slope: -0.7868)
+  • Low volume breakdown: 0.5x
+  • RS declining: -1.14
+FUNDAMENTAL SNAPSHOT - CTRN
+No data available
+
+################################################################################
+🔴 SELL #30: ETD | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $18.59
+🔴 RS: -1.085
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 23.4%
+  • 50 SMA declining (slope: -0.5776)
+  • Low volume breakdown: 0.8x
+  • RS declining: -1.08
+FUNDAMENTAL SNAPSHOT - ETD
+No data available
+
+================================================================================
+ADDITIONAL SELLS (494 more)
+================================================================================
+
+GLLD, HIMS, HY, IBRX, IMKTA, KRMN, LOVE, LZB, NXT, SKM
+VOYG, AA, ACAD, ADBE, AEBI, ALB, ALHC, ALKT, ANGO, ARE
+ARLP, ASIX, AVAV, AVGO, AX, BAC, BANC, BCC, BCS, BL
+BOH, BOKF, BRC, BURL, BVN, C, CBAN, CC, CDE, CDNL
+CEG, CENX, CFG, CNL, COF, CRK, CTGO, CTVA, DEC, DKNG
+DRVN, DVA, EFSC, EVCM, FBK, FBYD, FHN, FICO, FNB, FRME
+FTI, GAIN, GBX, GDOT, GRBK, GS, GSBD, HE, HMY, HSBC
+HTH, HUBS, HWC, IART, IE, IRM, KEY, KT, KTOS, LIF
+LINE, LMAT, LMND, LPLA, MAMA, MGY, MMI, MPAA, MS, MTRX
+MTX, MUX, NAVI, NG, NNE, NRIM, OIS, PCYO, PL, PODD
+PWP, REFI, REX, ROAD, RUN, SAH, SAN, SCM, SHEN, SKYD
+SPB, SQM, SSRM, SYF, TFIN, TPB, UEC, UVV, VRTS, WAL
+WBTN, WOLF, XRAY, YETI, COIN, AAL, AGNC, AIP, ALLY, AVO
+BBSI, BCH, BCSF, BFS, BKNG, BSAC, CASH, CCS, CHWY, CNM
+CNS, DBD, DEA, ECVT, EIKN, ELA, ELE, EMN, ENVA, FAF
+GL, GLPI, GPI, GSHD, HAL, HAPN, HSAI, IMMX, IONS, IPGP
+IPX, JANX, JEF, KBDC, KEP, KGC, LAD, LGIH, LNN, LPTH
+LVS, LWAY, MAKO, MC, MKSI, MTB, MTG, MUSA, NKE, NMRK
+NPCE, NRXS, OCUL, ON, OTF, PAAS, PHAT, PLAB, PNC, POWI
+PSBD, PZZA, RF, RIO, RITM, RNST, SF, SHOE, SNDK, STC
+SXI, TBBK, TFC, TLK, USAC, UTI, VEL, VSH, WFRD, WLFC
+WMS, ANDE, CRCL, DLX, DY, GASS, GLXY, UCTT, UPWK, AAOI
+ADM, AGCO, ALGM, ALK, AMAT, AMBQ, AMSC, AMSF, ASTE, ASTH
+AXP, BBT, BFAM, BHE, BKE, BKV, BLX, BV, CDNS, CLB
+CLPT, CLS, CPS, CRC, CVS, CYD, DAN, DASH, DFH, DIOD
+DX, ENS, EQT, ESE, ESOA, EXE, F, FCX, FG, FIG
+FIS, FLG, FORM, FRPH, GFS, GIS, GLP, HNRG, HUBG, HXL
+IMXI, INBX, INTT, IP, KLIC, KMT, LEA, LOPE, LRCX, LYTS
+MCY, MLI, MTZ, NBHC, NEXT, NGL, NHI, NMIH, NVDA, NVST
+OCC, OCFC, OFIX, OKLO, OMDA, ONTO, ORN, PAHC, PEGA, PLXS
+PRAA, PRDO, PRIM, PUMP, Q, REAX, RES, RKLB, SCCO, SD
+SEG, SLM, SSYS, STM, STRA, TBN, TG, TIGO, TPL, UAL
+UHAL, UMAC, UNF, VG, VITL, VTS, WERN, WLK, YELP, ZVRA
+AAP, ACI, ACLS, ADEA, ADTN, AEIS, AESI, AGMB, AGX, ALNY
+AORT, AP, APLD, AROC, ASTS, ASYS, ATEC, AVBP, AXTI, AZZ
+BCAX, BE, BELFA, BELFB, BHF, BIOA, BLZE, BROS, BWA, CALX
+CAT, CBT, CCJ, CEVA, CGEM, CGNX, CIEN, CIM, CION, CLFD
+CMC, CMI, CMP, CMRE, CPRT, CQP, CRMD, CRS, CRWV, DECK
+DOCN, ECG, ECHO, EFC, FCFS, FIX, FPS, FSLY, GBCI, GEL
+GEV, GIL, GMED, GNL, GOOG, GOOGL, HCC, HESM, HLIO, HOOD
+HOS, HRL, HUBB, IDYA, IESC, INOD, INTC, INVA, INVX, IRTC
+JBL, KE, KEYS, KLAC, KODK, KOP, KRUS, KURA, LAND, LBRT
+LEN, LFUS, LGN, LITE, MCHP, MCRI, MEC, MELI, MLYS, MNTN
+MOD, MP, MPLT, MRAM, MRTN, MTH, MTSI, NFG, NGS, NGVT
+NLY, NMFC, NPKI, NRDS, NREF, NSSC, OFRM, OII, OLED, OMCL
+OMF, ORIC, OSS, PAM, PDFS, PFLT, PKE, PSIX, RAIL, RAPP
+RDDT, RMBS, ROCK, RSI, RVLV, RYAM, SANM, SFM, SHAZ, SITM
+SNDX, SON, SPXC, STNE, STRL, SVCO, TDAY, TEO, TGS, TH
+TRIP, TRMB, TRS, TTMI, VCYT, VECO, VIAV, VMI, VPG, VRT
+VST, WDC, XPEL, ZG
+
+
+================================================================================
+END OF SCAN
+================================================================================
