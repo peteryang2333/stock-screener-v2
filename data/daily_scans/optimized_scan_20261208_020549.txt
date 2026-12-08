@@ -1,0 +1,140 @@
+================================================================================
+OPTIMIZED FULL MARKET SCAN - ALL US STOCKS
+Scan Date: 2026-12-08
+Generated: 2026-12-08 02:05:49
+================================================================================
+
+SCANNING STATISTICS
+--------------------------------------------------------------------------------
+Total Universe: 3,732 stocks
+Analyzed: 1,964 stocks
+Processing Time: 62.2 minutes
+Actual TPS: 1.00
+🔴 Error Rate: 5.52%
+Buy Signals: 0
+🔴 Sell Signals: 5
+
+
+============================================================
+BENCHMARK SUMMARY
+============================================================
+
+🟡 SPY Trend Classification:
+  Phase: 1 - Base Building
+  Trend: Consolidating
+  Current Price: $nan
+  🔴 50 SMA: $nan (slope: -0.0879)
+  🟢 200 SMA: $nan (slope: 0.0309)
+  🟢 Confidence: 85%
+
+Market Breadth (n=1964):
+  🟡 Phase 1 (Base Building): 1959 stocks (99.7%)
+  🟢 Phase 2 (Uptrend): 0 stocks (0.0%)
+  🟡 Phase 3 (Distribution): 0 stocks (0.0%)
+  🔴 Phase 4 (Downtrend): 5 stocks (0.3%)
+  🔴 Breadth Quality: Weak
+
+🔴 Market Regime: RISK-OFF
+
+Interpretation:
+  🔴 Defensive environment - raise cash, tighten stops
+  → Avoid new breakouts, focus on preservation
+============================================================
+
+
+================================================================================
+🟢 TOP BUY SIGNALS (Score >= 70) - 0 Total
+================================================================================
+
+✗ NO BUY SIGNALS TODAY
+
+
+================================================================================
+🔴 TOP SELL SIGNALS (Score >= 60) - 5 Total
+================================================================================
+
+
+################################################################################
+🚨 SELL #1: BFS | Score: 100/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $28.69
+🟡 RS: -0.075
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 5.6%
+  • 50 SMA declining (slope: -0.1861)
+  • High volume breakdown: 1.7x
+  • Weak RS rollover: -0.07
+FUNDAMENTAL SNAPSHOT - BFS
+No data available
+
+################################################################################
+🚨 SELL #2: DTK | Score: 90/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $20.92
+🟡 RS: -0.029
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Just below 50 SMA (1.9%)
+  • 50 SMA declining (slope: -0.1300)
+  • High volume breakdown: 2.0x
+  • Weak RS rollover: -0.03
+FUNDAMENTAL SNAPSHOT - DTK
+No data available
+
+################################################################################
+🚨 SELL #3: NCDL | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $11.22
+🟡 RS: -0.083
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Just below 50 SMA (1.2%)
+  • 50 SMA declining (slope: -0.0498)
+  • Elevated volume: 1.4x
+  • Weak RS rollover: -0.08
+FUNDAMENTAL SNAPSHOT - NCDL
+No data available
+
+################################################################################
+🔴 SELL #4: KBDC | Score: 75/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $12.51
+🟡 RS: -0.431
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 6.3%
+  • 50 SMA declining (slope: -0.0788)
+  • Low volume breakdown: 0.9x
+  • Weak RS rollover: -0.43
+FUNDAMENTAL SNAPSHOT - KBDC
+No data available
+
+################################################################################
+🟡 SELL #5: TYG | Score: 60/110
+################################################################################
+Phase: 4 | 🟡 Severity: MEDIUM
+Breakdown: $37.05
+🟢 RS: 0.294
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Just below 50 SMA (1.8%)
+  • 50 SMA declining (slope: -0.3027)
+  • Low volume breakdown: 0.9x
+  • RS still positive: 0.29
+FUNDAMENTAL SNAPSHOT - TYG
+No data available
+
+
+================================================================================
+END OF SCAN
+================================================================================
