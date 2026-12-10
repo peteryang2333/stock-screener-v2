@@ -448,8 +448,8 @@
     "in_earnings_season": false
   },
   "KVHI": {
-    "last_updated": "2026-08-14T13:25:47.081055",
-    "in_earnings_season": true
+    "last_updated": "2026-12-10T02:36:57.396998",
+    "in_earnings_season": false
   },
   "LBRX": {
     "last_updated": "2026-11-16T10:35:36.397912",
@@ -8624,7 +8624,7 @@
     "in_earnings_season": false
   },
   "CNL": {
-    "last_updated": "2026-09-09T15:59:53.838201",
+    "last_updated": "2026-12-10T02:18:16.443845",
     "in_earnings_season": false
   },
   "HOS": {
@@ -9425,6 +9425,18 @@
   },
   "TCX": {
     "last_updated": "2026-12-08T23:48:44.821091",
+    "in_earnings_season": false
+  },
+  "FBIZ": {
+    "last_updated": "2026-12-10T02:25:40.328095",
+    "in_earnings_season": false
+  },
+  "PLBC": {
+    "last_updated": "2026-12-10T02:48:59.531763",
+    "in_earnings_season": false
+  },
+  "VNCE": {
+    "last_updated": "2026-12-10T03:03:53.532606",
     "in_earnings_season": false
   }
 }
