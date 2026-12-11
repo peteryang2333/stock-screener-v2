@@ -2288,8 +2288,8 @@
     "in_earnings_season": false
   },
   "SIF": {
-    "last_updated": "2026-08-10T13:46:31.716837",
-    "in_earnings_season": true
+    "last_updated": "2026-12-11T05:55:32.469097",
+    "in_earnings_season": false
   },
   "SIGI": {
     "last_updated": "2026-11-16T10:53:53.481101",
@@ -7476,8 +7476,8 @@
     "in_earnings_season": false
   },
   "OPHC": {
-    "last_updated": "2026-08-12T13:38:26.980444",
-    "in_earnings_season": true
+    "last_updated": "2026-12-11T05:46:42.521859",
+    "in_earnings_season": false
   },
   "OTF": {
     "last_updated": "2026-12-01T01:29:43.484579",
@@ -8632,19 +8632,19 @@
     "in_earnings_season": false
   },
   "ARCT": {
-    "last_updated": "2026-09-10T15:46:10.673255",
+    "last_updated": "2026-12-11T05:09:34.299520",
     "in_earnings_season": false
   },
   "CBC": {
-    "last_updated": "2026-09-10T15:52:28.691113",
+    "last_updated": "2026-12-11T05:15:50.206881",
     "in_earnings_season": false
   },
   "JILL": {
-    "last_updated": "2026-09-10T16:12:15.117630",
+    "last_updated": "2026-12-11T05:35:25.370922",
     "in_earnings_season": false
   },
   "STAA": {
-    "last_updated": "2026-09-10T16:34:58.506818",
+    "last_updated": "2026-12-11T05:57:47.450301",
     "in_earnings_season": false
   },
   "FLXS": {
@@ -9437,6 +9437,10 @@
   },
   "VNCE": {
     "last_updated": "2026-12-10T03:03:53.532606",
+    "in_earnings_season": false
+  },
+  "BCML": {
+    "last_updated": "2026-12-11T05:12:05.173128",
     "in_earnings_season": false
   }
 }
