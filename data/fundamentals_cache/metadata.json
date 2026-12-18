@@ -7336,8 +7336,8 @@
     "in_earnings_season": false
   },
   "CAC": {
-    "last_updated": "2026-08-11T13:01:21.427977",
-    "in_earnings_season": true
+    "last_updated": "2026-12-18T17:23:23.671831",
+    "in_earnings_season": false
   },
   "CVCO": {
     "last_updated": "2026-11-16T10:18:31.357534",
@@ -8656,7 +8656,7 @@
     "in_earnings_season": false
   },
   "PBAM": {
-    "last_updated": "2026-09-16T16:40:35.879824",
+    "last_updated": "2026-12-18T17:55:53.672203",
     "in_earnings_season": false
   },
   "BAFN": {
@@ -9537,6 +9537,14 @@
   },
   "VMET": {
     "last_updated": "2026-12-16T06:26:43.069788",
+    "in_earnings_season": false
+  },
+  "BRSL": {
+    "last_updated": "2026-12-18T17:22:24.692842",
+    "in_earnings_season": false
+  },
+  "MMED": {
+    "last_updated": "2026-12-18T17:49:15.596816",
     "in_earnings_season": false
   }
 }
