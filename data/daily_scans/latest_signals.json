@@ -1,10 +1,10 @@
 {
- "scan_date": "2026-12-24",
- "generated_at": "2026-12-24T19:12:03",
+ "scan_date": "2026-12-25",
+ "generated_at": "2026-12-25T19:13:15",
  "universe": 3720,
  "analyzed": 1893,
- "buy_n": 332,
- "sell_n": 603,
+ "buy_n": 329,
+ "sell_n": 600,
  "spy_trend": "Consolidating",
  "breadth": "Fair",
  "buys": [
@@ -30,7 +30,7 @@
     "🟢 Revenue: 3Q avg 9.8% QoQ (-20.0% → 46.0% → 3.4%)",
     "🟢 EPS: +134% YoY (strong earnings)",
     "✓ Inventory drawing (-8.9% QoQ - strong demand)",
-    "✓ Volume heavier on up days (0.8M vs 0.3M, ratio 3.02)",
+    "✓ Volume heavier on up days (0.8M vs 0.3M, ratio 3.01)",
     "✓ Strong RS: 1.149 (outperforming SPY)"
    ]
   },
@@ -69,21 +69,21 @@
    "severity": null,
    "breakout_price": null,
    "breakdown_level": null,
-   "stop_loss": 250.81,
-   "target": 362.28,
+   "stop_loss": 251.3,
+   "target": 362.99,
    "risk_reward_ratio": 3.0,
-   "rs_slope": 0.282,
+   "rs_slope": 0.285,
    "volume_ratio": null,
    "vcp_quality": null,
    "minervini_template_score": 100,
    "reasons": [
-    "Strong Stage 2: 17.3% above 50 SMA",
+    "Strong Stage 2: 17.6% above 50 SMA",
     "SMAs rising strongly (50:0.938, 200:0.460)",
     "🟢 Revenue: 3Q avg 14.1% QoQ (5.2% → 23.3% → 13.7%)",
     "🟢 EPS: +111% YoY (strong earnings)",
     "Inventory neutral (2.9% QoQ)",
     "✓ Volume heavier on up days (0.9M vs 0.5M, ratio 1.97)",
-    "✓ Strong RS: 0.282 (outperforming SPY)"
+    "✓ Strong RS: 0.285 (outperforming SPY)"
    ]
   },
   {
@@ -244,28 +244,28 @@
   },
   {
    "ticker": "ECO",
-   "score": 106.5,
+   "score": 106.8,
    "score_max": 125,
    "phase": 2,
    "entry_quality": "Good",
    "severity": null,
    "breakout_price": null,
    "breakdown_level": null,
-   "stop_loss": 81.63,
-   "target": 117.91,
-   "risk_reward_ratio": 3.0,
-   "rs_slope": 0.184,
+   "stop_loss": 81.15,
+   "target": 116.91,
+   "risk_reward_ratio": 3.07,
+   "rs_slope": 0.171,
    "volume_ratio": null,
    "vcp_quality": null,
    "minervini_template_score": 100,
    "reasons": [
-    "Strong Stage 2: 10.6% above 50 SMA",
+    "Good Stage 2: 9.7% above 50 SMA",
     "SMAs rising strongly (50:0.086, 200:0.366)",
     "🟢 Revenue: 3Q avg 59.6% QoQ (34.1% → 87.4% → 57.3%)",
     "🟢 EPS: +923% YoY (strong earnings)",
     "✓ Inventory drawing (-29.2% QoQ - strong demand)",
     "Volume pattern neutral (ratio 1.00)",
-    "✓ Strong RS: 0.184 (outperforming SPY)"
+    "✓ Strong RS: 0.171 (outperforming SPY)"
    ]
   },
   {
@@ -303,47 +303,47 @@
    "severity": null,
    "breakout_price": null,
    "breakdown_level": null,
-   "stop_loss": 117.88,
-   "target": 170.27,
+   "stop_loss": 118.13,
+   "target": 170.64,
    "risk_reward_ratio": 3.0,
-   "rs_slope": 0.983,
+   "rs_slope": 0.986,
    "volume_ratio": null,
    "vcp_quality": null,
    "minervini_template_score": 100,
    "reasons": [
-    "Strong Stage 2: 12.4% above 50 SMA",
+    "Strong Stage 2: 12.7% above 50 SMA",
     "SMAs rising strongly (50:0.437, 200:0.504)",
     "🟢 Revenue: 3Q avg 11.3% QoQ (6.8% → 16.7% → 10.4%)",
     "🟢 EPS: +3400% YoY (strong earnings)",
     "⚠ Inventory building (14.4% QoQ)",
-    "✓ Volume heavier on up days (2.2M vs 0.6M, ratio 3.51)",
-    "✓ Strong RS: 0.983 (outperforming SPY)"
+    "✓ Volume heavier on up days (1.5M vs 0.8M, ratio 2.03)",
+    "✓ Strong RS: 0.986 (outperforming SPY)"
    ]
   },
   {
    "ticker": "ATI",
-   "score": 105.6,
+   "score": 105.9,
    "score_max": 125,
    "phase": 2,
    "entry_quality": "Good",
    "severity": null,
    "breakout_price": null,
    "breakdown_level": null,
-   "stop_loss": 202.08,
-   "target": 291.89,
+   "stop_loss": 201.89,
+   "target": 291.62,
    "risk_reward_ratio": 3.0,
-   "rs_slope": 0.842,
+   "rs_slope": 0.841,
    "volume_ratio": null,
    "vcp_quality": null,
    "minervini_template_score": 87,
    "reasons": [
-    "Strong Stage 2: 19.8% above 50 SMA",
+    "Strong Stage 2: 19.7% above 50 SMA",
     "SMAs rising strongly (50:0.179, 200:0.132)",
     "🟢 Revenue: 3Q avg 6.7% QoQ (-2.2% → 9.5% → 12.9%)",
     "🟢 EPS: +76% YoY (strong earnings)",
     "Inventory neutral (-0.6% QoQ)",
-    "Volume slightly heavier on up days (ratio 1.27)",
-    "✓ Strong RS: 0.842 (outperforming SPY)"
+    "✓ Volume heavier on up days (1.3M vs 1.0M, ratio 1.31)",
+    "✓ Strong RS: 0.841 (outperforming SPY)"
    ]
   },
   {
@@ -394,7 +394,7 @@
     "🟡 Revenue: 3Q avg 4.3% QoQ (4.6% → 4.5% → 3.9%)",
     "🟢 EPS: +222% YoY (strong earnings)",
     "Inventory neutral (0.6% QoQ)",
-    "✓ Volume heavier on up days (1.2M vs 0.2M, ratio 5.43)",
+    "✓ Volume heavier on up days (1.2M vs 0.2M, ratio 5.42)",
     "✓ Strong RS: 0.686 (outperforming SPY)"
    ]
   },
@@ -498,8 +498,34 @@
     "🟢 Revenue: 3Q avg 13.7% QoQ (23.5% → 9.5% → 8.2%)",
     "🟢 EPS: +121% YoY (strong earnings)",
     "Inventory neutral (0.0% QoQ)",
-    "⚠ Volume heavier on down days (ratio 0.86 - distribution)",
+    "⚠ Volume heavier on down days (ratio 0.87 - distribution)",
     "✓ Strong RS: 0.112 (outperforming SPY)"
+   ]
+  },
+  {
+   "ticker": "TRGP",
+   "score": 102.8,
+   "score_max": 125,
+   "phase": 2,
+   "entry_quality": "Good",
+   "severity": null,
+   "breakout_price": null,
+   "breakdown_level": null,
+   "stop_loss": 292.53,
+   "target": 411.48,
+   "risk_reward_ratio": 3.96,
+   "rs_slope": 0.249,
+   "volume_ratio": null,
+   "vcp_quality": null,
+   "minervini_template_score": 100,
+   "reasons": [
+    "Good Stage 2: 7.1% above 50 SMA",
+    "SMAs rising strongly (50:0.152, 200:0.135)",
+    "🟢 Revenue: 3Q avg 11.8% QoQ (1.0% → 8.4% → 26.1%)",
+    "🟢 EPS: +38% YoY",
+    "⚠ Inventory building (9.7% QoQ)",
+    "✓ Volume heavier on up days (1.3M vs 0.9M, ratio 1.44)",
+    "✓ Strong RS: 0.249 (outperforming SPY)"
    ]
   },
   {
@@ -529,81 +555,55 @@
    ]
   },
   {
-   "ticker": "TRGP",
-   "score": 102.4,
-   "score_max": 125,
-   "phase": 2,
-   "entry_quality": "Good",
-   "severity": null,
-   "breakout_price": null,
-   "breakdown_level": null,
-   "stop_loss": 292.53,
-   "target": 411.48,
-   "risk_reward_ratio": 3.96,
-   "rs_slope": 0.249,
-   "volume_ratio": null,
-   "vcp_quality": null,
-   "minervini_template_score": 100,
-   "reasons": [
-    "Good Stage 2: 7.1% above 50 SMA",
-    "SMAs rising strongly (50:0.152, 200:0.135)",
-    "🟢 Revenue: 3Q avg 11.8% QoQ (1.0% → 8.4% → 26.1%)",
-    "🟢 EPS: +38% YoY",
-    "⚠ Inventory building (9.7% QoQ)",
-    "✓ Volume heavier on up days (1.2M vs 0.9M, ratio 1.40)",
-    "✓ Strong RS: 0.249 (outperforming SPY)"
-   ]
-  },
-  {
-   "ticker": "HNI",
-   "score": 102.2,
-   "score_max": 125,
-   "phase": 2,
-   "entry_quality": "Good",
-   "severity": null,
-   "breakout_price": null,
-   "breakdown_level": null,
-   "stop_loss": 48.12,
-   "target": 66.07,
-   "risk_reward_ratio": 5.65,
-   "rs_slope": 0.022,
-   "volume_ratio": null,
-   "vcp_quality": 63.0,
-   "minervini_template_score": 100,
-   "reasons": [
-    "Good Stage 2: 4.5% above 50 SMA",
-    "SMAs rising strongly (50:0.142, 200:0.062)",
-    "🟢 Revenue: 3Q avg 23.0% QoQ (51.7% → 9.3% → 8.2%)",
-    "🟢 EPS: +40% YoY",
-    "Inventory neutral (1.7% QoQ)",
-    "Volume pattern neutral (ratio 1.02)",
-    "Neutral RS: 0.022"
-   ]
-  },
-  {
    "ticker": "DHT",
-   "score": 102.0,
+   "score": 101.9,
    "score_max": 125,
    "phase": 2,
    "entry_quality": "Good",
    "severity": null,
    "breakout_price": null,
    "breakdown_level": null,
-   "stop_loss": 21.62,
-   "target": 31.23,
+   "stop_loss": 21.48,
+   "target": 31.03,
    "risk_reward_ratio": 3.0,
-   "rs_slope": 0.156,
+   "rs_slope": 0.146,
    "volume_ratio": null,
    "vcp_quality": null,
    "minervini_template_score": 100,
    "reasons": [
-    "Strong Stage 2: 11.2% above 50 SMA",
+    "Strong Stage 2: 10.5% above 50 SMA",
     "SMAs rising moderately",
     "🟢 Revenue: 3Q avg 32.9% QoQ (29.4% → 52.8% → 16.6%)",
     "🟢 EPS: +500% YoY (strong earnings)",
     "⚠ Inventory building (8.1% QoQ)",
     "Volume pattern neutral (ratio 1.00)",
-    "✓ Strong RS: 0.156 (outperforming SPY)"
+    "✓ Strong RS: 0.146 (outperforming SPY)"
+   ]
+  },
+  {
+   "ticker": "HNI",
+   "score": 101.8,
+   "score_max": 125,
+   "phase": 2,
+   "entry_quality": "Good",
+   "severity": null,
+   "breakout_price": null,
+   "breakdown_level": null,
+   "stop_loss": 48.11,
+   "target": 65.82,
+   "risk_reward_ratio": 6.04,
+   "rs_slope": 0.017,
+   "volume_ratio": null,
+   "vcp_quality": 62.7,
+   "minervini_template_score": 100,
+   "reasons": [
+    "Good Stage 2: 4.2% above 50 SMA",
+    "SMAs rising strongly (50:0.141, 200:0.062)",
+    "🟢 Revenue: 3Q avg 23.0% QoQ (51.7% → 9.3% → 8.2%)",
+    "🟢 EPS: +40% YoY",
+    "Inventory neutral (1.7% QoQ)",
+    "Volume pattern neutral (ratio 1.02)",
+    "Neutral RS: 0.017"
    ]
   },
   {
@@ -633,6 +633,32 @@
    ]
   },
   {
+   "ticker": "DOC",
+   "score": 101.4,
+   "score_max": 125,
+   "phase": 2,
+   "entry_quality": "Good",
+   "severity": null,
+   "breakout_price": 20.6,
+   "breakdown_level": null,
+   "stop_loss": 19.52,
+   "target": 27.29,
+   "risk_reward_ratio": 4.29,
+   "rs_slope": 0.03,
+   "volume_ratio": null,
+   "vcp_quality": 68.7,
+   "minervini_template_score": 87,
+   "reasons": [
+    "Good Stage 2: 6.5% above 50 SMA",
+    "SMAs rising strongly (50:0.085, 200:0.096)",
+    "🟡 VCP Breakout (5 contractions) (low volume)",
+    "🟡 Revenue: 3Q avg 4.5% QoQ (4.7% → 2.5% → 6.4%)",
+    "🟢 EPS: +112% YoY (strong earnings)",
+    "Volume pattern neutral (ratio 1.00)",
+    "Neutral RS: 0.030"
+   ]
+  },
+  {
    "ticker": "INSM",
    "score": 101.3,
    "score_max": 125,
@@ -659,29 +685,29 @@
    ]
   },
   {
-   "ticker": "DOC",
-   "score": 100.8,
+   "ticker": "HAE",
+   "score": 100.6,
    "score_max": 125,
    "phase": 2,
    "entry_quality": "Good",
    "severity": null,
-   "breakout_price": 20.6,
+   "breakout_price": 126.09,
    "breakdown_level": null,
-   "stop_loss": 19.52,
-   "target": 27.14,
-   "risk_reward_ratio": 4.62,
-   "rs_slope": 0.022,
+   "stop_loss": 124.06,
+   "target": 175.04,
+   "risk_reward_ratio": 3.81,
+   "rs_slope": 0.627,
    "volume_ratio": null,
-   "vcp_quality": 68.3,
-   "minervini_template_score": 87,
+   "vcp_quality": 54.0,
+   "minervini_template_score": 100,
    "reasons": [
-    "Good Stage 2: 5.9% above 50 SMA",
-    "SMAs rising strongly (50:0.085, 200:0.096)",
-    "🟡 VCP Breakout (5 contractions) (low volume)",
-    "🟡 Revenue: 3Q avg 4.5% QoQ (4.7% → 2.5% → 6.4%)",
-    "🟢 EPS: +112% YoY (strong earnings)",
-    "Volume pattern neutral (ratio 1.00)",
-    "Neutral RS: 0.022"
+    "Good Stage 2: 9.1% above 50 SMA",
+    "SMAs rising strongly (50:0.338, 200:0.378)",
+    "🟡 VCP Breakout (3 contractions) (low volume)",
+    "🟡 Revenue: 3Q avg 1.9% QoQ (2.2% → -2.0% → 5.4%)",
+    "🟢 EPS: +23% YoY",
+    "Inventory neutral (-0.6% QoQ)",
+    "⚠ Volume heavier on down days (ratio 0.52 - distribution)"
    ]
   },
   {
@@ -705,7 +731,7 @@
     "SMAs rising strongly (50:0.240, 200:0.196)",
     "🟡 Revenue: 3Q avg 4.9% QoQ (2.4% → 9.4% → 3.0%)",
     "🟢 EPS: +650% YoY (strong earnings)",
-    "✓ Volume heavier on up days (5.5M vs 2.5M, ratio 2.22)",
+    "✓ Volume heavier on up days (5.5M vs 2.5M, ratio 2.20)",
     "✓ Strong RS: 1.068 (outperforming SPY)",
     "🟢 Good R/R: 3.0:1 ($8.22 upside)"
    ]
@@ -731,7 +757,7 @@
     "SMAs rising strongly (50:0.277, 200:0.175)",
     "🟢 Revenue: 3Q avg 22.0% QoQ (-3.6% → 34.7% → 35.0%)",
     "🟢 EPS: +43% YoY",
-    "✓ Volume heavier on up days (4.9M vs 2.7M, ratio 1.79)",
+    "✓ Volume heavier on up days (4.9M vs 2.7M, ratio 1.81)",
     "✓ Strong RS: 0.132 (outperforming SPY)",
     "🟢 Outstanding R/R: 7.4:1 ($55.39 upside, $7.52 risk)"
    ]
@@ -783,35 +809,9 @@
     "SMAs rising strongly (50:0.632, 200:0.189)",
     "🟡 Revenue: 3Q avg 3.4% QoQ (3.5% → 4.1% → 2.5%)",
     "🟢 EPS: +129% YoY (strong earnings)",
-    "✓ Volume heavier on up days (7.9M vs 3.1M, ratio 2.51)",
+    "✓ Volume heavier on up days (8.1M vs 3.1M, ratio 2.58)",
     "✓ Strong RS: 0.267 (outperforming SPY)",
     "🟢 Good R/R: 3.4:1 ($9.85 upside)"
-   ]
-  },
-  {
-   "ticker": "HAE",
-   "score": 99.7,
-   "score_max": 125,
-   "phase": 2,
-   "entry_quality": "Good",
-   "severity": null,
-   "breakout_price": 126.09,
-   "breakdown_level": null,
-   "stop_loss": 124.06,
-   "target": 175.63,
-   "risk_reward_ratio": 3.67,
-   "rs_slope": 0.632,
-   "volume_ratio": null,
-   "vcp_quality": 54.3,
-   "minervini_template_score": 100,
-   "reasons": [
-    "Good Stage 2: 9.5% above 50 SMA",
-    "SMAs rising strongly (50:0.338, 200:0.378)",
-    "🟡 VCP Breakout (3 contractions) (low volume)",
-    "🟡 Revenue: 3Q avg 1.9% QoQ (2.2% → -2.0% → 5.4%)",
-    "🟢 EPS: +23% YoY",
-    "Inventory neutral (-0.6% QoQ)",
-    "⚠ Volume heavier on down days (ratio 0.52 - distribution)"
    ]
   },
   {
@@ -862,8 +862,34 @@
     "🟢 Revenue: 3Q avg 5.0% QoQ (6.5% → 4.1% → 4.5%)",
     "🟢 EPS: +79% YoY (strong earnings)",
     "Inventory neutral (0.6% QoQ)",
-    "✓ Volume heavier on up days (0.1M vs 0.1M, ratio 1.79)",
+    "✓ Volume heavier on up days (0.1M vs 0.1M, ratio 1.78)",
     "Weak RS: -0.060"
+   ]
+  },
+  {
+   "ticker": "CON",
+   "score": 99.4,
+   "score_max": 125,
+   "phase": 2,
+   "entry_quality": "Good",
+   "severity": null,
+   "breakout_price": null,
+   "breakdown_level": null,
+   "stop_loss": 41.83,
+   "target": 59.29,
+   "risk_reward_ratio": 3.62,
+   "rs_slope": 0.244,
+   "volume_ratio": null,
+   "vcp_quality": null,
+   "minervini_template_score": 100,
+   "reasons": [
+    "Good Stage 2: 8.0% above 50 SMA",
+    "SMAs rising strongly (50:0.395, 200:0.326)",
+    "🟡 Revenue: 3Q avg 4.9% QoQ (5.7% → 6.4% → 2.7%)",
+    "🟢 EPS: +37% YoY",
+    "✓ Volume heavier on up days (1.3M vs 0.8M, ratio 1.54)",
+    "✓ Strong RS: 0.244 (outperforming SPY)",
+    "🟢 Good R/R: 3.6:1 ($13.68 upside)"
    ]
   },
   {
@@ -916,32 +942,6 @@
     "✓ Volume heavier on up days (0.8M vs 0.3M, ratio 2.31)",
     "✓ Strong RS: 0.288 (outperforming SPY)",
     "🟢 Good R/R: 3.0:1 ($30.71 upside)"
-   ]
-  },
-  {
-   "ticker": "CON",
-   "score": 99.0,
-   "score_max": 125,
-   "phase": 2,
-   "entry_quality": "Good",
-   "severity": null,
-   "breakout_price": null,
-   "breakdown_level": null,
-   "stop_loss": 41.83,
-   "target": 59.4,
-   "risk_reward_ratio": 3.55,
-   "rs_slope": 0.246,
-   "volume_ratio": null,
-   "vcp_quality": null,
-   "minervini_template_score": 100,
-   "reasons": [
-    "Good Stage 2: 8.1% above 50 SMA",
-    "SMAs rising strongly (50:0.395, 200:0.326)",
-    "🟡 Revenue: 3Q avg 4.9% QoQ (5.7% → 6.4% → 2.7%)",
-    "🟢 EPS: +37% YoY",
-    "✓ Volume heavier on up days (1.3M vs 0.8M, ratio 1.54)",
-    "✓ Strong RS: 0.246 (outperforming SPY)",
-    "🟢 Good R/R: 3.5:1 ($13.71 upside)"
    ]
   },
   {
@@ -1018,8 +1018,34 @@
     "🔴 Revenue: 3Q avg -0.1% QoQ (-2.1% → 1.0% → 0.7%)",
     "🟢 EPS: +300% YoY (strong earnings)",
     "⚠ Inventory building (6.1% QoQ)",
-    "✓ Volume heavier on up days (0.2M vs 0.0M, ratio 4.30)",
+    "✓ Volume heavier on up days (0.2M vs 0.0M, ratio 4.29)",
     "✓ Strong RS: 0.150 (outperforming SPY)"
+   ]
+  },
+  {
+   "ticker": "IOT",
+   "score": 98.6,
+   "score_max": 125,
+   "phase": 2,
+   "entry_quality": "Good",
+   "severity": null,
+   "breakout_price": null,
+   "breakdown_level": null,
+   "stop_loss": 41.14,
+   "target": 56.08,
+   "risk_reward_ratio": 6.49,
+   "rs_slope": 0.312,
+   "volume_ratio": null,
+   "vcp_quality": null,
+   "minervini_template_score": 100,
+   "reasons": [
+    "Good Stage 2: 3.8% above 50 SMA",
+    "SMAs rising strongly (50:0.096, 200:0.186)",
+    "🟢 Revenue: 3Q avg 6.9% QoQ (6.8% → 7.8% → 6.2%)",
+    "🟢 EPS: +200% YoY (strong earnings)",
+    "⚠ Inventory building (9.2% QoQ)",
+    "Volume pattern neutral (ratio 1.10)",
+    "✓ Strong RS: 0.312 (outperforming SPY)"
    ]
   },
   {
@@ -1101,60 +1127,8 @@
    ]
   },
   {
-   "ticker": "IOT",
-   "score": 98.3,
-   "score_max": 125,
-   "phase": 2,
-   "entry_quality": "Good",
-   "severity": null,
-   "breakout_price": null,
-   "breakdown_level": null,
-   "stop_loss": 41.14,
-   "target": 56.15,
-   "risk_reward_ratio": 6.33,
-   "rs_slope": 0.314,
-   "volume_ratio": null,
-   "vcp_quality": null,
-   "minervini_template_score": 100,
-   "reasons": [
-    "Good Stage 2: 3.9% above 50 SMA",
-    "SMAs rising strongly (50:0.096, 200:0.186)",
-    "🟢 Revenue: 3Q avg 6.9% QoQ (6.8% → 7.8% → 6.2%)",
-    "🟢 EPS: +200% YoY (strong earnings)",
-    "⚠ Inventory building (9.2% QoQ)",
-    "Volume pattern neutral (ratio 1.05)",
-    "✓ Strong RS: 0.314 (outperforming SPY)"
-   ]
-  },
-  {
-   "ticker": "V",
-   "score": 98.2,
-   "score_max": 125,
-   "phase": 2,
-   "entry_quality": "Good",
-   "severity": null,
-   "breakout_price": 430.99,
-   "breakdown_level": null,
-   "stop_loss": 416.61,
-   "target": 581.63,
-   "risk_reward_ratio": 4.36,
-   "rs_slope": 0.119,
-   "volume_ratio": null,
-   "vcp_quality": 61.7,
-   "minervini_template_score": 100,
-   "reasons": [
-    "Good Stage 2: 6.3% above 50 SMA",
-    "SMAs rising strongly (50:0.301, 200:0.162)",
-    "🟡 VCP Breakout (3 contractions) (low volume)",
-    "🟡 Revenue: 3Q avg 3.7% QoQ (3.0% → 3.6% → 4.3%)",
-    "🟢 EPS: +22% YoY",
-    "Volume pattern neutral (ratio 1.00)",
-    "✓ Strong RS: 0.119 (outperforming SPY)"
-   ]
-  },
-  {
    "ticker": "TMO",
-   "score": 98.1,
+   "score": 98.3,
    "score_max": 125,
    "phase": 2,
    "entry_quality": "Good",
@@ -1175,7 +1149,33 @@
     "🟡 Revenue: 3Q avg 0.1% QoQ (-9.9% → 9.0% → 1.2%)",
     "🟡 EPS: +9% YoY",
     "Inventory neutral (0.3% QoQ)",
-    "Volume pattern neutral (ratio 1.06)"
+    "Volume pattern neutral (ratio 1.09)"
+   ]
+  },
+  {
+   "ticker": "V",
+   "score": 98.2,
+   "score_max": 125,
+   "phase": 2,
+   "entry_quality": "Good",
+   "severity": null,
+   "breakout_price": 430.99,
+   "breakdown_level": null,
+   "stop_loss": 416.61,
+   "target": 581.63,
+   "risk_reward_ratio": 4.36,
+   "rs_slope": 0.119,
+   "volume_ratio": null,
+   "vcp_quality": 61.6,
+   "minervini_template_score": 100,
+   "reasons": [
+    "Good Stage 2: 6.3% above 50 SMA",
+    "SMAs rising strongly (50:0.301, 200:0.162)",
+    "🟡 VCP Breakout (3 contractions) (low volume)",
+    "🟡 Revenue: 3Q avg 3.7% QoQ (3.0% → 3.6% → 4.3%)",
+    "🟢 EPS: +22% YoY",
+    "Volume pattern neutral (ratio 1.00)",
+    "✓ Strong RS: 0.119 (outperforming SPY)"
    ]
   },
   {
@@ -1303,9 +1303,35 @@
     "SMAs rising weakly",
     "🟡 Revenue: 3Q avg 2.8% QoQ (2.6% → 0.5% → 5.2%)",
     "🟢 EPS: +76% YoY (strong earnings)",
-    "✓ Volume heavier on up days (3.1M vs 1.0M, ratio 3.14)",
+    "✓ Volume heavier on up days (3.1M vs 1.0M, ratio 3.13)",
     "✓ Strong RS: 0.329 (outperforming SPY)",
     "🟢 Good R/R: 3.0:1 ($69.14 upside)"
+   ]
+  },
+  {
+   "ticker": "VAC",
+   "score": 97.4,
+   "score_max": 125,
+   "phase": 2,
+   "entry_quality": "Good",
+   "severity": null,
+   "breakout_price": null,
+   "breakdown_level": null,
+   "stop_loss": 116.09,
+   "target": 162.16,
+   "risk_reward_ratio": 4.32,
+   "rs_slope": 0.84,
+   "volume_ratio": null,
+   "vcp_quality": null,
+   "minervini_template_score": 100,
+   "reasons": [
+    "Good Stage 2: 9.2% above 50 SMA",
+    "SMAs rising strongly (50:0.284, 200:0.309)",
+    "🟡 Revenue: 3Q avg 1.2% QoQ (-5.0% → 5.0% → 3.6%)",
+    "🟢 EPS: +3300% YoY (strong earnings)",
+    "Inventory neutral (0.9% QoQ)",
+    "⚠ Volume heavier on down days (ratio 0.78 - distribution)",
+    "✓ Strong RS: 0.840 (outperforming SPY)"
    ]
   },
   {
@@ -1413,32 +1439,6 @@
    ]
   },
   {
-   "ticker": "VAC",
-   "score": 96.7,
-   "score_max": 125,
-   "phase": 2,
-   "entry_quality": "Good",
-   "severity": null,
-   "breakout_price": null,
-   "breakdown_level": null,
-   "stop_loss": 116.87,
-   "target": 162.16,
-   "risk_reward_ratio": 4.76,
-   "rs_slope": 0.83,
-   "volume_ratio": null,
-   "vcp_quality": null,
-   "minervini_template_score": 100,
-   "reasons": [
-    "Good Stage 2: 8.5% above 50 SMA",
-    "SMAs rising strongly (50:0.284, 200:0.308)",
-    "🟡 Revenue: 3Q avg 1.2% QoQ (-5.0% → 5.0% → 3.6%)",
-    "🟢 EPS: +3300% YoY (strong earnings)",
-    "Inventory neutral (0.9% QoQ)",
-    "⚠ Volume heavier on down days (ratio 0.78 - distribution)",
-    "✓ Strong RS: 0.830 (outperforming SPY)"
-   ]
-  },
-  {
    "ticker": "VSTS",
    "score": 96.7,
    "score_max": 125,
@@ -1491,32 +1491,6 @@
    ]
   },
   {
-   "ticker": "DD",
-   "score": 96.5,
-   "score_max": 125,
-   "phase": 2,
-   "entry_quality": "Good",
-   "severity": null,
-   "breakout_price": null,
-   "breakdown_level": null,
-   "stop_loss": 146.65,
-   "target": 197.88,
-   "risk_reward_ratio": 8.2,
-   "rs_slope": -0.236,
-   "volume_ratio": null,
-   "vcp_quality": null,
-   "minervini_template_score": 87,
-   "reasons": [
-    "Weak Stage 2: 2.8% above 50 SMA",
-    "SMAs rising strongly (50:0.333, 200:0.030)",
-    "🔴 Revenue: 3Q avg nan% QoQ (-189.8% → nan% → nan%)",
-    "🟢 EPS: +203% YoY (strong earnings)",
-    "Inventory neutral (2.4% QoQ)",
-    "Volume slightly heavier on up days (ratio 1.28)",
-    "⚠ Declining RS: -0.236 (underperforming SPY)"
-   ]
-  },
-  {
    "ticker": "HURN",
    "score": 96.4,
    "score_max": 125,
@@ -1543,7 +1517,33 @@
    ]
   },
   {
-   "ticker": "APPN",
+   "ticker": "DD",
+   "score": 96.2,
+   "score_max": 125,
+   "phase": 2,
+   "entry_quality": "Good",
+   "severity": null,
+   "breakout_price": null,
+   "breakdown_level": null,
+   "stop_loss": 146.65,
+   "target": 197.43,
+   "risk_reward_ratio": 8.73,
+   "rs_slope": -0.239,
+   "volume_ratio": null,
+   "vcp_quality": null,
+   "minervini_template_score": 87,
+   "reasons": [
+    "Weak Stage 2: 2.5% above 50 SMA",
+    "SMAs rising strongly (50:0.333, 200:0.030)",
+    "🔴 Revenue: 3Q avg nan% QoQ (-189.8% → nan% → nan%)",
+    "🟢 EPS: +203% YoY (strong earnings)",
+    "Inventory neutral (2.4% QoQ)",
+    "Volume slightly heavier on up days (ratio 1.28)",
+    "⚠ Declining RS: -0.239 (underperforming SPY)"
+   ]
+  },
+  {
+   "ticker": "BBIO",
    "score": 96.1,
    "score_max": 125,
    "phase": 2,
@@ -1551,25 +1551,50 @@
    "severity": null,
    "breakout_price": null,
    "breakdown_level": null,
-   "stop_loss": 52.38,
-   "target": 73.76,
-   "risk_reward_ratio": 3.9,
-   "rs_slope": 0.074,
+   "stop_loss": 86.77,
+   "target": 116.28,
+   "risk_reward_ratio": 10.0,
+   "rs_slope": 0.109,
    "volume_ratio": null,
    "vcp_quality": null,
    "minervini_template_score": 100,
    "reasons": [
-    "Good Stage 2: 7.4% above 50 SMA",
-    "SMAs rising strongly (50:0.742, 200:0.455)",
-    "🟢 Revenue: 3Q avg 5.2% QoQ (-0.3% → 0.5% → 15.4%)",
-    "🟢 EPS: +70% YoY (strong earnings)",
-    "⚠ Volume heavier on down days (ratio 0.80 - distribution)",
-    "Positive RS: 0.074",
-    "🟢 Good R/R: 3.9:1 ($17.02 upside)"
+    "Strong Stage 2: 10.9% above 50 SMA",
+    "SMAs rising strongly (50:0.624, 200:0.147)",
+    "🟢 Revenue: 3Q avg 32.1% QoQ (26.2% → 25.3% → 44.9%)",
+    "🟢 EPS: +56% YoY (strong earnings)",
+    "⚠ Inventory building (13.0% QoQ)",
+    "⚠ Volume heavier on down days (ratio 0.33 - distribution)",
+    "✓ Strong RS: 0.109 (outperforming SPY)"
    ]
   }
  ],
  "sells": [
+  {
+   "ticker": "ALKT",
+   "score": 100,
+   "score_max": 110,
+   "phase": 4,
+   "entry_quality": null,
+   "severity": "critical",
+   "breakout_price": null,
+   "breakdown_level": 13.32,
+   "stop_loss": null,
+   "target": null,
+   "risk_reward_ratio": null,
+   "rs_slope": -0.367,
+   "volume_ratio": 1.54,
+   "vcp_quality": null,
+   "minervini_template_score": null,
+   "reasons": [
+    "In Phase 4 (Downtrend)",
+    "Broke below 50 SMA by 7.7%",
+    "50 SMA declining (slope: -0.3292)",
+    "High volume breakdown: 1.5x",
+    "Weak RS rollover: -0.37",
+    "Failed breakout - closed back inside base"
+   ]
+  },
   {
    "ticker": "GSHD",
    "score": 82,
@@ -1608,14 +1633,14 @@
    "target": null,
    "risk_reward_ratio": null,
    "rs_slope": -3.079,
-   "volume_ratio": 0.29,
+   "volume_ratio": 0.61,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
     "In Phase 4 (Downtrend)",
     "Broke below 50 SMA by 28.8%",
     "50 SMA declining (slope: -0.8080)",
-    "Low volume breakdown: 0.3x",
+    "Low volume breakdown: 0.6x",
     "Sharp RS decline: -3.08",
     "Failed breakout - closed back inside base"
    ]
@@ -1632,7 +1657,7 @@
    "stop_loss": null,
    "target": null,
    "risk_reward_ratio": null,
-   "rs_slope": -2.081,
+   "rs_slope": -2.082,
    "volume_ratio": 0.15,
    "vcp_quality": null,
    "minervini_template_score": null,
@@ -1707,16 +1732,16 @@
    "stop_loss": null,
    "target": null,
    "risk_reward_ratio": null,
-   "rs_slope": -4.362,
+   "rs_slope": -4.367,
    "volume_ratio": 0.51,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
     "In Phase 4 (Downtrend)",
-    "Broke below 50 SMA by 34.1%",
+    "Broke below 50 SMA by 34.3%",
     "50 SMA declining (slope: -0.3952)",
     "Low volume breakdown: 0.5x",
-    "Sharp RS decline: -4.36",
+    "Sharp RS decline: -4.37",
     "Failed breakout - closed back inside base"
    ]
   },
@@ -1728,17 +1753,17 @@
    "entry_quality": null,
    "severity": "critical",
    "breakout_price": null,
-   "breakdown_level": 84.52,
+   "breakdown_level": 84.51,
    "stop_loss": null,
    "target": null,
    "risk_reward_ratio": null,
-   "rs_slope": -2.187,
+   "rs_slope": -2.193,
    "volume_ratio": 0.39,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
     "In Phase 4 (Downtrend)",
-    "Broke below 50 SMA by 38.2%",
+    "Broke below 50 SMA by 38.4%",
     "50 SMA declining (slope: -1.0827)",
     "Low volume breakdown: 0.4x",
     "Sharp RS decline: -2.19",
@@ -1758,7 +1783,7 @@
    "target": null,
    "risk_reward_ratio": null,
    "rs_slope": -2.974,
-   "volume_ratio": 0.22,
+   "volume_ratio": 0.23,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
@@ -1832,16 +1857,16 @@
    "stop_loss": null,
    "target": null,
    "risk_reward_ratio": null,
-   "rs_slope": -2.153,
+   "rs_slope": -2.16,
    "volume_ratio": 0.42,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
     "In Phase 4 (Downtrend)",
-    "Broke below 50 SMA by 20.7%",
-    "50 SMA declining (slope: -0.1433)",
+    "Broke below 50 SMA by 20.9%",
+    "50 SMA declining (slope: -0.1434)",
     "Low volume breakdown: 0.4x",
-    "Sharp RS decline: -2.15",
+    "Sharp RS decline: -2.16",
     "Failed breakout - closed back inside base"
    ]
   },
@@ -1857,14 +1882,14 @@
    "stop_loss": null,
    "target": null,
    "risk_reward_ratio": null,
-   "rs_slope": -2.106,
+   "rs_slope": -2.112,
    "volume_ratio": 0.27,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
     "In Phase 4 (Downtrend)",
-    "Broke below 50 SMA by 21.6%",
-    "50 SMA declining (slope: -0.2766)",
+    "Broke below 50 SMA by 21.8%",
+    "50 SMA declining (slope: -0.2767)",
     "Low volume breakdown: 0.3x",
     "Sharp RS decline: -2.11",
     "Failed breakout - closed back inside base"
@@ -1882,16 +1907,16 @@
    "stop_loss": null,
    "target": null,
    "risk_reward_ratio": null,
-   "rs_slope": -2.192,
+   "rs_slope": -2.215,
    "volume_ratio": 0.3,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
     "In Phase 4 (Downtrend)",
-    "Broke below 50 SMA by 18.6%",
-    "50 SMA declining (slope: -0.3409)",
+    "Broke below 50 SMA by 19.3%",
+    "50 SMA declining (slope: -0.3411)",
     "Low volume breakdown: 0.3x",
-    "Sharp RS decline: -2.19",
+    "Sharp RS decline: -2.22",
     "Failed breakout - closed back inside base"
    ]
   },
@@ -1958,14 +1983,14 @@
    "target": null,
    "risk_reward_ratio": null,
    "rs_slope": -4.595,
-   "volume_ratio": 0.31,
+   "volume_ratio": 0.37,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
     "In Phase 4 (Downtrend)",
     "Broke below 50 SMA by 47.4%",
     "50 SMA declining (slope: -0.7717)",
-    "Low volume breakdown: 0.3x",
+    "Low volume breakdown: 0.4x",
     "Sharp RS decline: -4.59",
     "Failed breakout - closed back inside base"
    ]
@@ -2032,13 +2057,13 @@
    "stop_loss": null,
    "target": null,
    "risk_reward_ratio": null,
-   "rs_slope": -1.734,
+   "rs_slope": -1.735,
    "volume_ratio": 0.56,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
     "In Phase 4 (Downtrend)",
-    "Broke below 50 SMA by 16.3%",
+    "Broke below 50 SMA by 16.4%",
     "50 SMA declining (slope: -0.0402)",
     "Low volume breakdown: 0.6x",
     "RS declining: -1.73",
@@ -2057,16 +2082,16 @@
    "stop_loss": null,
    "target": null,
    "risk_reward_ratio": null,
-   "rs_slope": -1.547,
+   "rs_slope": -1.545,
    "volume_ratio": 0.33,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
     "In Phase 4 (Downtrend)",
-    "Broke below 50 SMA by 11.2%",
+    "Broke below 50 SMA by 11.1%",
     "50 SMA declining (slope: -0.0245)",
     "Low volume breakdown: 0.3x",
-    "RS declining: -1.55",
+    "RS declining: -1.54",
     "Failed breakout - closed back inside base"
    ]
   },
@@ -2082,7 +2107,7 @@
    "stop_loss": null,
    "target": null,
    "risk_reward_ratio": null,
-   "rs_slope": -1.1,
+   "rs_slope": -1.099,
    "volume_ratio": 0.27,
    "vcp_quality": null,
    "minervini_template_score": null,
@@ -2107,7 +2132,7 @@
    "stop_loss": null,
    "target": null,
    "risk_reward_ratio": null,
-   "rs_slope": -1.22,
+   "rs_slope": -1.221,
    "volume_ratio": 0.32,
    "vcp_quality": null,
    "minervini_template_score": null,
@@ -2133,7 +2158,7 @@
    "target": null,
    "risk_reward_ratio": null,
    "rs_slope": -1.442,
-   "volume_ratio": 0.48,
+   "volume_ratio": 0.49,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
@@ -2158,14 +2183,14 @@
    "target": null,
    "risk_reward_ratio": null,
    "rs_slope": -1.17,
-   "volume_ratio": 0.87,
+   "volume_ratio": 0.97,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
     "In Phase 4 (Downtrend)",
     "Broke below 50 SMA by 21.7%",
     "50 SMA declining (slope: -1.7724)",
-    "Low volume breakdown: 0.9x",
+    "Low volume breakdown: 1.0x",
     "RS declining: -1.17",
     "Failed breakout - closed back inside base"
    ]
@@ -2182,13 +2207,13 @@
    "stop_loss": null,
    "target": null,
    "risk_reward_ratio": null,
-   "rs_slope": -1.448,
+   "rs_slope": -1.454,
    "volume_ratio": 0.32,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
     "In Phase 4 (Downtrend)",
-    "Broke below 50 SMA by 17.0%",
+    "Broke below 50 SMA by 17.2%",
     "50 SMA declining (slope: -0.4359)",
     "Low volume breakdown: 0.3x",
     "RS declining: -1.45",
@@ -2232,16 +2257,16 @@
    "stop_loss": null,
    "target": null,
    "risk_reward_ratio": null,
-   "rs_slope": -1.354,
+   "rs_slope": -1.356,
    "volume_ratio": 0.29,
    "vcp_quality": null,
    "minervini_template_score": null,
    "reasons": [
     "In Phase 4 (Downtrend)",
-    "Broke below 50 SMA by 10.6%",
+    "Broke below 50 SMA by 10.7%",
     "50 SMA declining (slope: -0.2398)",
     "Low volume breakdown: 0.3x",
-    "RS declining: -1.35",
+    "RS declining: -1.36",
     "Failed breakout - closed back inside base"
    ]
   },
@@ -2292,31 +2317,6 @@
     "50 SMA declining (slope: -0.2397)",
     "Low volume breakdown: 0.3x",
     "RS declining: -1.69",
-    "Failed breakout - closed back inside base"
-   ]
-  },
-  {
-   "ticker": "CENX",
-   "score": 77,
-   "score_max": 110,
-   "phase": 4,
-   "entry_quality": null,
-   "severity": "high",
-   "breakout_price": null,
-   "breakdown_level": 31.43,
-   "stop_loss": null,
-   "target": null,
-   "risk_reward_ratio": null,
-   "rs_slope": -1.012,
-   "volume_ratio": 0.33,
-   "vcp_quality": null,
-   "minervini_template_score": null,
-   "reasons": [
-    "In Phase 4 (Downtrend)",
-    "Broke below 50 SMA by 13.0%",
-    "50 SMA declining (slope: -0.5080)",
-    "Low volume breakdown: 0.3x",
-    "RS declining: -1.01",
     "Failed breakout - closed back inside base"
    ]
   }
