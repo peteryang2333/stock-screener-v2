@@ -8692,7 +8692,7 @@
     "in_earnings_season": false
   },
   "SAMG": {
-    "last_updated": "2026-09-28T19:56:56.204608",
+    "last_updated": "2026-12-28T22:41:44.576245",
     "in_earnings_season": false
   },
   "WSBF": {
@@ -8700,7 +8700,7 @@
     "in_earnings_season": false
   },
   "XRN": {
-    "last_updated": "2026-09-28T20:09:40.275214",
+    "last_updated": "2026-12-28T22:54:16.558862",
     "in_earnings_season": false
   },
   "BAND": {
@@ -9549,6 +9549,14 @@
   },
   "FRAF": {
     "last_updated": "2026-12-24T18:32:16.678726",
+    "in_earnings_season": false
+  },
+  "AMPL": {
+    "last_updated": "2026-12-28T21:56:15.252094",
+    "in_earnings_season": false
+  },
+  "OPRT": {
+    "last_updated": "2026-12-28T22:34:27.330851",
     "in_earnings_season": false
   }
 }
